@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-11-27T20:50:00-06:00",
+  "as_of": "2026-11-28T14:20:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -2508,6 +2508,14 @@
       "kind": "homework",
       "source": "English Daily Agendas sheet",
       "as_of": "2026-11-25T14:15:00-06:00"
+    },
+    {
+      "id": "band-orlando-autopay-1201",
+      "title": "Band Orlando trip: $400 AutoPay charge (Bob Rogers Travel/GroupCollect)",
+      "date": "2026-12-01",
+      "kind": "fee",
+      "source": "Gmail (Bob Rogers Travel reminder 11/28)",
+      "as_of": "2026-11-28T14:20:00-06:00"
     }
   ],
   "work": [
@@ -5024,7 +5032,7 @@
       "source": "canvas",
       "submitted_at": null,
       "as_of": "2026-11-08T14:25:00-06:00",
-      "note": "Canvas: due Fri 11/13 11:59pm, 10 pts. Confirmed live 11/6.",
+      "note": "Canvas: due Fri 11/13 11:59pm, 10 pts. Confirmed live 11/6. Canvas email: graded Sat 11/28 12:37pm CT (score not in email).",
       "followup": {
         "due_by": null,
         "email_draft": null,
@@ -5032,7 +5040,8 @@
       },
       "canvas": {
         "as_of": "2026-11-07T21:00:00-06:00"
-      }
+      },
+      "graded_at": "2026-11-28T12:37:00-06:00"
     },
     {
       "id": "eng-choicebook-checkin2-1120",
@@ -5461,9 +5470,37 @@
       },
       "score": null,
       "graded_at": null
+    },
+    {
+      "id": "eng-10-3-team-resp-graded",
+      "title": "English: 10.3 - Individual Team Responsibilities",
+      "classId": "english-10",
+      "due": "2026-11-19T23:59:00",
+      "status": "graded",
+      "school_status": "graded",
+      "student_status": null,
+      "score": null,
+      "points": null,
+      "late": false,
+      "discrepancy": false,
+      "source": "gmail-canvas",
+      "submitted_at": null,
+      "graded_at": "2026-11-28T12:52:00-06:00",
+      "as_of": "2026-11-28T14:20:00-06:00",
+      "note": "Canvas email: graded Sat 11/28 12:52pm CT (score not in email).",
+      "followup": {
+        "due_by": null,
+        "email_draft": null,
+        "email_sent": false
+      }
     }
   ],
   "notes": [
+    {
+      "id": "after-school-2026-11-28T14:15:00",
+      "as_of": "2026-11-28T14:20:00-06:00",
+      "text": "Sat 11/28 ~2:20pm CT PARTIAL (Fall Break; Orin computer offline): ParentVUE login page, vault refs unavailable, no attempt; Canvas/agenda sheet did not render. Grade rows left at 11/27 2:20pm live read. Gmail NEW: English LOTF Quiz #4 graded 12:37pm and 10.3 Team Responsibilities graded 12:52pm (no scores in email); Orlando band trip $400 AutoPay Tue 12/1. oeband payments unchanged, widgets did not render; OE homepage no events."
+    },
     {
       "id": "bedtime-2026-11-27T21:00:00",
       "as_of": "2026-11-27T20:50:00-06:00",
