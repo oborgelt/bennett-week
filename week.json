@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-11-28T14:20:00-06:00",
+  "as_of": "2026-11-28T20:50:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -5022,17 +5022,17 @@
       "title": "English: LOTF Quiz #4 - Ch 8-10",
       "classId": "english-10",
       "due": "2026-11-13T23:59:00",
-      "status": "open",
-      "school_status": "open",
+      "status": "graded",
+      "school_status": "graded",
       "student_status": null,
-      "score": null,
+      "score": "10/10",
       "points": 10,
       "late": false,
       "discrepancy": false,
       "source": "canvas",
       "submitted_at": null,
       "as_of": "2026-11-08T14:25:00-06:00",
-      "note": "Canvas: due Fri 11/13 11:59pm, 10 pts. Confirmed live 11/6. Canvas email: graded Sat 11/28 12:37pm CT (score not in email).",
+      "note": "Canvas: due Fri 11/13 11:59pm, 10 pts. Confirmed live 11/6. Canvas email: graded Sat 11/28 12:37pm CT (score not in email). | Canvas LIVE 11/28 9pm: 10/10.",
       "followup": {
         "due_by": null,
         "email_draft": null,
@@ -5045,11 +5045,11 @@
     },
     {
       "id": "eng-choicebook-checkin2-1120",
-      "title": "English: Choice Book Project Check-In #2",
+      "title": "English: Choice Book Check-In #2",
       "classId": "english-10",
       "due": "2026-11-20T23:59:00",
-      "status": "open",
-      "school_status": "open",
+      "status": "missing",
+      "school_status": "missing",
       "student_status": null,
       "score": null,
       "points": 5,
@@ -5058,7 +5058,7 @@
       "source": "canvas",
       "submitted_at": null,
       "as_of": "2026-11-08T14:25:00-06:00",
-      "note": "Goodson. On Canvas, logged after-school Fri 10/23: -/5 due 11/20 11:59pm CT.",
+      "note": "Goodson. Canvas LIVE 11/28 9pm: -/5 labeled MISSING (due Fri 11/20 11:59pm). ParentVUE still shows English 0 missing. Bennett has not said it is done.",
       "followup": {
         "due_by": null,
         "email_draft": null,
@@ -5479,7 +5479,7 @@
       "status": "graded",
       "school_status": "graded",
       "student_status": null,
-      "score": null,
+      "score": "6/10",
       "points": null,
       "late": false,
       "discrepancy": false,
@@ -5487,7 +5487,7 @@
       "submitted_at": null,
       "graded_at": "2026-11-28T12:52:00-06:00",
       "as_of": "2026-11-28T14:20:00-06:00",
-      "note": "Canvas email: graded Sat 11/28 12:52pm CT (score not in email).",
+      "note": "Canvas email: graded Sat 11/28 12:52pm CT (score not in email). | Canvas LIVE 11/28 9pm: 6/10.",
       "followup": {
         "due_by": null,
         "email_draft": null,
@@ -5496,6 +5496,11 @@
     }
   ],
   "notes": [
+    {
+      "id": "bedtime-2026-11-28T21:00:00",
+      "as_of": "2026-11-28T20:50:00-06:00",
+      "text": "Sat 11/28 ~9pm CT: Canvas + ParentVUE LIVE (PV via Chrome autofill, 1st try). PV all unchanged, 0 missing (Chem last updated 11/28, still 98.7). Canvas Eng 90.54 to 90.09: LOTF Quiz #4 10/10, 10.3 Team Responsibilities 6/10; Choice Book Check-In #2 (due 11/20, 5 pts) now labeled MISSING on Canvas (PV not synced). Chem 98.67, Web 94.64 unchanged; Web 4.14-4.17 due Mon 11/30 9:20am. Gmail nothing new after 2:20; PV inbox nothing new; no Plaud today; no said-done discrepancy."
+    },
     {
       "id": "after-school-2026-11-28T14:15:00",
       "as_of": "2026-11-28T14:20:00-06:00",
@@ -6255,9 +6260,9 @@
       "letter": "A+",
       "percent": 99.0,
       "missing": 0,
-      "detail": "99 A+, 0 missing, no change",
+      "detail": "99.0 A+, 0 missing, no change",
       "source": "ParentVUE",
-      "as_of": "2026-11-27T14:20:00-06:00"
+      "as_of": "2026-11-28T20:50:00-06:00"
     },
     {
       "classId": "sociology",
@@ -6267,9 +6272,9 @@
       "letter": "A-",
       "percent": 91.0,
       "missing": 0,
-      "detail": "91 A-, 0 missing, no change",
+      "detail": "91.0 A-, 0 missing, no change",
       "source": "ParentVUE",
-      "as_of": "2026-11-27T14:20:00-06:00"
+      "as_of": "2026-11-28T20:50:00-06:00"
     },
     {
       "classId": "web-design",
@@ -6279,9 +6284,9 @@
       "letter": "A",
       "percent": 95.0,
       "missing": 0,
-      "detail": "95 A, 0 missing, no change",
+      "detail": "95.0 A, 0 missing, no change",
       "source": "ParentVUE",
-      "as_of": "2026-11-27T14:20:00-06:00"
+      "as_of": "2026-11-28T20:50:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -6293,7 +6298,7 @@
       "missing": 0,
       "detail": "98.7 A+, 0 missing, no change",
       "source": "ParentVUE",
-      "as_of": "2026-11-27T14:20:00-06:00"
+      "as_of": "2026-11-28T20:50:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -6305,7 +6310,7 @@
       "missing": 0,
       "detail": "99.69 A+, 0 missing, no change",
       "source": "ParentVUE",
-      "as_of": "2026-11-27T14:20:00-06:00"
+      "as_of": "2026-11-28T20:50:00-06:00"
     },
     {
       "classId": "english-10",
@@ -6315,9 +6320,9 @@
       "letter": "A-",
       "percent": 90.28,
       "missing": 0,
-      "detail": "90.28 A-, 0 missing, no change",
+      "detail": "90.28 A-; Canvas 90.09, 1 missing",
       "source": "ParentVUE",
-      "as_of": "2026-11-27T14:20:00-06:00"
+      "as_of": "2026-11-28T20:50:00-06:00"
     },
     {
       "classId": "geometry",
@@ -6327,9 +6332,9 @@
       "letter": "B",
       "percent": 87.0,
       "missing": 0,
-      "detail": "87 B, 0 missing, no change",
+      "detail": "87.0 B, 0 missing, no change",
       "source": "ParentVUE",
-      "as_of": "2026-11-27T14:20:00-06:00"
+      "as_of": "2026-11-28T20:50:00-06:00"
     }
   ],
   "grade_history": [
@@ -7437,6 +7442,20 @@
       "as_of": "2026-11-25T14:15:00-06:00",
       "source": "ParentVUE",
       "note": "11/25 live (Canvas: Chem 98.67, Web 94.64, Eng 90.54)",
+      "grades": {
+        "band": 99.0,
+        "sociology": 91.0,
+        "web-design": 95.0,
+        "chemistry": 98.7,
+        "strength-conditioning": 99.69,
+        "english-10": 90.28,
+        "geometry": 87.0
+      }
+    },
+    {
+      "as_of": "2026-11-28T20:50:00-06:00",
+      "source": "ParentVUE",
+      "note": "11/28 9pm live (Canvas: Chem 98.67, Web 94.64, Eng 90.09; Canvas marks Choice Book Check-In #2 missing)",
       "grades": {
         "band": 99.0,
         "sociology": 91.0,
