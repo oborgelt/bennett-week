@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-11-29T21:00:00-06:00",
+  "as_of": "2026-11-30T14:20:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -154,6 +154,23 @@
     }
   ],
   "events": [
+    {
+      "id": "academy-apply-close-1204",
+      "title": "Two-Year / Four-Year Academy applications close Fri 12/4 (midnight)",
+      "date": "2026-12-04",
+      "kind": "deadline",
+      "source": "District email 11/30 + district calendar",
+      "as_of": "2026-11-30T14:20:00-06:00"
+    },
+    {
+      "id": "eng-103-ce-1201",
+      "title": "10.3 Culminating Event (team winners): leave 2nd hour 9:15am, meet Mrs. Foster lower commons, bus 9:30am; bring all items",
+      "start": "2026-12-01T09:15:00",
+      "kind": "school",
+      "source": "Canvas announcements Foster + Pfeiff 11/30 9:28am",
+      "as_of": "2026-11-30T14:20:00-06:00",
+      "note": "Permission slip to Mrs. Foster Rm 814 today 11/30 or tomorrow morning at the bus."
+    },
     {
       "id": "band-combined-reh-1204",
       "title": "Band: 6:50 AM combined rehearsal (required, graded)",
@@ -5087,8 +5104,8 @@
       "discrepancy": false,
       "source": "canvas",
       "submitted_at": null,
-      "as_of": "2026-11-08T14:25:00-06:00",
-      "note": "Goodson. Canvas LIVE 11/28 9pm: -/5 labeled MISSING (due Fri 11/20 11:59pm). ParentVUE still shows English 0 missing. Bennett has not said it is done.",
+      "as_of": "2026-11-30T14:20:00-06:00",
+      "note": "Goodson. Canvas LIVE 11/28 9pm: -/5 labeled MISSING (due Fri 11/20 11:59pm). ParentVUE still shows English 0 missing. Bennett has not said it is done. | Canvas LIVE 11/30 2:20pm: shows -/5 with no Missing label now; PV 0 missing.",
       "followup": {
         "due_by": null,
         "email_draft": null,
@@ -5112,8 +5129,8 @@
       "discrepancy": false,
       "source": "canvas",
       "submitted_at": null,
-      "as_of": "2026-10-23T14:20:00",
-      "note": "Goodson. On Canvas, logged after-school Fri 10/23: -/30 due 12/11 11:59pm CT.",
+      "as_of": "2026-11-30T14:20:00-06:00",
+      "note": "Goodson. On Canvas, logged after-school Fri 10/23: -/30 due 12/11 11:59pm CT. Still on Canvas 11/30, due Fri 12/11.",
       "followup": {
         "due_by": null,
         "email_draft": null,
@@ -5137,8 +5154,8 @@
       "discrepancy": false,
       "source": "canvas",
       "submitted_at": null,
-      "as_of": "2026-10-23T14:20:00",
-      "note": "Goodson. On Canvas, logged after-school Fri 10/23: -/50 due 12/11 11:59pm CT.",
+      "as_of": "2026-11-30T14:20:00-06:00",
+      "note": "Goodson. On Canvas, logged after-school Fri 10/23: -/50 due 12/11 11:59pm CT. Still on Canvas 11/30, due Fri 12/11.",
       "followup": {
         "due_by": null,
         "email_draft": null,
@@ -5283,13 +5300,13 @@
       "title": "English: Helzberg Internal Judging",
       "classId": "english-10",
       "due": "2026-11-19T23:59:00",
-      "status": "open",
+      "status": "graded",
       "points": 20,
       "late": false,
       "submitted_at": null,
       "source": "canvas",
-      "note": "Canvas 20 pts, due 11/19. Seen 11/5.",
-      "school_status": "open",
+      "note": "Canvas 20 pts, due 11/19. Seen 11/5. Canvas email: graded Mon 11/30 11:46am CT (score not in email); Canvas Eng 90.09 to 89.62.",
+      "school_status": "graded",
       "student_status": null,
       "discrepancy": false,
       "followup": {
@@ -5297,7 +5314,8 @@
         "email_draft": null,
         "email_sent": false
       },
-      "as_of": "2026-11-08T14:25:00-06:00"
+      "as_of": "2026-11-30T14:20:00-06:00",
+      "graded_at": "2026-11-30T11:46:00-06:00"
     },
     {
       "id": "eng-helzberg-slides-1119",
@@ -5523,9 +5541,83 @@
         "email_draft": null,
         "email_sent": false
       }
+    },
+    {
+      "id": "chem-sigfigs-quiz",
+      "title": "Chemistry: Significant Figures Quiz",
+      "classId": "chemistry",
+      "due": null,
+      "status": "graded",
+      "school_status": "graded",
+      "student_status": null,
+      "score": null,
+      "points": null,
+      "late": false,
+      "discrepancy": false,
+      "source": "gmail-canvas",
+      "submitted_at": null,
+      "graded_at": "2026-11-29T20:22:00-06:00",
+      "as_of": "2026-11-30T14:20:00-06:00",
+      "note": "Canvas email: graded Sun 11/29 8:22pm CT (score not in email); matches PV Chem 98.7 to 97.3 on 11/29.",
+      "followup": {
+        "due_by": null,
+        "email_draft": null,
+        "email_sent": false
+      }
+    },
+    {
+      "id": "web-5-1-sdlc-1215",
+      "title": "Web Design: 5.1 Software Development Cycle",
+      "classId": "web-design",
+      "due": "2026-12-15T10:05:00",
+      "status": "open",
+      "school_status": "open",
+      "student_status": null,
+      "score": null,
+      "points": null,
+      "late": false,
+      "discrepancy": false,
+      "source": "canvas",
+      "submitted_at": null,
+      "graded_at": null,
+      "as_of": "2026-11-30T14:20:00-06:00",
+      "note": "Canvas 11/30: 25 pts due Tue 12/15 10:05am.",
+      "followup": {
+        "due_by": null,
+        "email_draft": null,
+        "email_sent": false
+      }
+    },
+    {
+      "id": "eng-argument-ondemand-1204",
+      "title": "English: Argument writing on-demand (in class)",
+      "classId": "english-10",
+      "due": "2026-12-04T13:05:00",
+      "status": "open",
+      "school_status": "open",
+      "student_status": null,
+      "score": null,
+      "points": null,
+      "late": false,
+      "discrepancy": false,
+      "source": "english-sheet",
+      "submitted_at": null,
+      "graded_at": null,
+      "as_of": "2026-11-30T14:20:00-06:00",
+      "note": "English agenda sheet: due by end of hour Fri 12/4 (sheet layout unclear).",
+      "followup": {
+        "due_by": null,
+        "email_draft": null,
+        "email_sent": false
+      }
     }
   ],
   "notes": [
+    {
+      "id": "after-school-2026-11-30T14:10:00",
+      "as_of": "2026-11-30T14:20:00-06:00",
+      "text": "Mon 11/30 ~2:20pm CT FULL: ParentVUE LIVE (autofill, 1st try) all % unchanged (Soc 91, Geo 87 show updated 11/30, same numbers), 0 missing, no new attendance, inbox nothing after Fillingham 11/29; Alerts not readable. Canvas LIVE: Eng 90.09 to 89.62 (Helzberg Internal Judging graded 11:46am); Choice Book Check-In #2 now -/5 without Missing label; Chem 97.29, Web 94.64. NEW: 10.3 CE Tue 12/1 for team winners, leave 2nd hr 9:15am, bus 9:30am, permission slip to Foster Rm 814. Chem Sig Figs Quiz graded 11/29 8:22pm (explains Chem dip). Next due: Eng argument on-demand Fri 12/4 in class; Choice Book Project + Q2 Journal Fri 12/11; Web 5.1 Tue 12/15. Academy apps close 12/4. oeband widgets 401, East events not visible, district calendar no closures thru 12/6. No Plaud school content. Dad time thru Thu 12/3 4:30pm."
+    },
     {
       "id": "bedtime-2026-11-29T21:00:00",
       "as_of": "2026-11-29T21:00:00-06:00",
@@ -6300,9 +6392,9 @@
       "letter": "A+",
       "percent": 99.0,
       "missing": 0,
-      "detail": "99.0 A+, 0 missing, no change at 9pm",
+      "detail": "No change at 2:20 check",
       "source": "ParentVUE",
-      "as_of": "2026-11-29T21:00:00-06:00"
+      "as_of": "2026-11-30T14:20:00-06:00"
     },
     {
       "classId": "sociology",
@@ -6312,9 +6404,9 @@
       "letter": "A-",
       "percent": 91.0,
       "missing": 0,
-      "detail": "91.0 A-, 0 missing, no change at 9pm",
+      "detail": "No change; PV updated 11/30",
       "source": "ParentVUE",
-      "as_of": "2026-11-29T21:00:00-06:00"
+      "as_of": "2026-11-30T14:20:00-06:00"
     },
     {
       "classId": "web-design",
@@ -6324,9 +6416,9 @@
       "letter": "A",
       "percent": 95.0,
       "missing": 0,
-      "detail": "95.0 A, 0 missing, no change at 9pm",
+      "detail": "No change at 2:20 check",
       "source": "ParentVUE",
-      "as_of": "2026-11-29T21:00:00-06:00"
+      "as_of": "2026-11-30T14:20:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -6336,9 +6428,9 @@
       "letter": "A",
       "percent": 97.3,
       "missing": 0,
-      "detail": "97.3 A, down from 98.7 today; 0 missing",
+      "detail": "No change; Sig Figs Quiz graded",
       "source": "ParentVUE",
-      "as_of": "2026-11-29T21:00:00-06:00"
+      "as_of": "2026-11-30T14:20:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -6348,9 +6440,9 @@
       "letter": "A+",
       "percent": 99.69,
       "missing": 0,
-      "detail": "99.69 A+, 0 missing, no change at 9pm",
+      "detail": "No change at 2:20 check",
       "source": "ParentVUE",
-      "as_of": "2026-11-29T21:00:00-06:00"
+      "as_of": "2026-11-30T14:20:00-06:00"
     },
     {
       "classId": "english-10",
@@ -6360,9 +6452,9 @@
       "letter": "A-",
       "percent": 90.28,
       "missing": 0,
-      "detail": "90.28 A-; Canvas 90.09, 1 missing",
+      "detail": "Canvas 89.62 after Helzberg graded",
       "source": "ParentVUE",
-      "as_of": "2026-11-29T21:00:00-06:00"
+      "as_of": "2026-11-30T14:20:00-06:00"
     },
     {
       "classId": "geometry",
@@ -6372,9 +6464,9 @@
       "letter": "B",
       "percent": 87.0,
       "missing": 0,
-      "detail": "87.0 B, 0 missing, no change at 9pm",
+      "detail": "No change; PV updated 11/30",
       "source": "ParentVUE",
-      "as_of": "2026-11-29T21:00:00-06:00"
+      "as_of": "2026-11-30T14:20:00-06:00"
     }
   ],
   "grade_history": [
