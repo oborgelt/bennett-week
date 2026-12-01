@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-11-30T21:00:00-06:00",
+  "as_of": "2026-12-01T14:15:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -154,6 +154,14 @@
     }
   ],
   "events": [
+    {
+      "id": "counselor-s2-schedule-change-1211",
+      "title": "Semester 2 schedule change request form closes after school Fri 12/11 (reopens 1/6, closes 1/11)",
+      "date": "2026-12-11",
+      "kind": "deadline",
+      "source": "Counselor Josie Rentfrow email 12/1 10:09am (grad audit attached)",
+      "as_of": "2026-12-01T14:15:00-06:00"
+    },
     {
       "id": "academy-apply-close-1204",
       "title": "Two-Year / Four-Year Academy applications close Fri 12/4 (midnight)",
@@ -5104,8 +5112,8 @@
       "discrepancy": false,
       "source": "canvas",
       "submitted_at": null,
-      "as_of": "2026-11-30T14:20:00-06:00",
-      "note": "Goodson. Canvas LIVE 11/28 9pm: -/5 labeled MISSING (due Fri 11/20 11:59pm). ParentVUE still shows English 0 missing. Bennett has not said it is done. | Canvas LIVE 11/30 2:20pm: shows -/5 with no Missing label now; PV 0 missing.",
+      "as_of": "2026-12-01T14:15:00-06:00",
+      "note": "Goodson. Canvas LIVE 11/28 9pm: -/5 labeled MISSING (due Fri 11/20 11:59pm). ParentVUE still shows English 0 missing. Bennett has not said it is done. | Canvas LIVE 11/30 2:20pm: shows -/5 with no Missing label now; PV 0 missing. | Canvas LIVE 12/1 2:15pm: Missing label is back (-/5). PV not read 12/1.",
       "followup": {
         "due_by": null,
         "email_draft": null,
@@ -5610,9 +5618,37 @@
         "email_draft": null,
         "email_sent": false
       }
+    },
+    {
+      "id": "chem-mole-ratio-fecu-1130",
+      "title": "Chemistry: Mole Ratio of Iron:Copper",
+      "classId": "chemistry",
+      "due": "2026-11-30T23:59:00",
+      "status": "unknown",
+      "school_status": "unknown",
+      "student_status": null,
+      "score": null,
+      "points": null,
+      "late": false,
+      "discrepancy": false,
+      "source": "canvas",
+      "submitted_at": null,
+      "graded_at": null,
+      "as_of": "2026-12-01T14:15:00-06:00",
+      "note": "Canvas activity: created 11/29 6:42pm CT, due Mon 11/30 11:59pm; not yet in Chem gradebook list, so status unknown (likely a lab).",
+      "followup": {
+        "due_by": null,
+        "email_draft": null,
+        "email_sent": false
+      }
     }
   ],
   "notes": [
+    {
+      "id": "after-school-2026-12-01T14:10:00",
+      "as_of": "2026-12-01T14:15:00-06:00",
+      "text": "Tue 12/1 ~2:15pm CT PARTIAL: ParentVUE NOT read (login page, autofill empty, no attempt made); PV grade rows stay at 11/30 9pm live read. Canvas LIVE: Eng 89.62 (Choice Book Check-In #2 Missing label back), Web 94.64, Chem 97.29, all unchanged; nothing due 12/1-12/4 on Canvas. New Chem item Mole Ratio of Iron:Copper (due 11/30 11:59pm, not in gradebook yet). Gmail NEW: counselor Rentfrow 12/1 10:09am: grad audit + S2 schedule change form, closes Fri 12/11; Orlando AutoPay $412 paid 12/1, $641 left. oeband no Dec items; English sheet did not render; district: no closures thru 12/12, Academy apps close 12/4. Dad time thru Thu 12/3 4:30pm."
+    },
     {
       "id": "after-school-2026-11-30T14:10:00",
       "as_of": "2026-11-30T14:20:00-06:00",
@@ -6397,7 +6433,7 @@
       "letter": "A+",
       "percent": 99.0,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "Refresh pending",
       "source": "ParentVUE",
       "as_of": "2026-11-30T21:00:00-06:00"
     },
@@ -6409,7 +6445,7 @@
       "letter": "A-",
       "percent": 91.0,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "Refresh pending",
       "source": "ParentVUE",
       "as_of": "2026-11-30T21:00:00-06:00"
     },
@@ -6421,7 +6457,7 @@
       "letter": "A",
       "percent": 95.0,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "Canvas 94.64 unchanged 12/1",
       "source": "ParentVUE",
       "as_of": "2026-11-30T21:00:00-06:00"
     },
@@ -6433,7 +6469,7 @@
       "letter": "A",
       "percent": 97.3,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "Canvas 97.29 unchanged 12/1",
       "source": "ParentVUE",
       "as_of": "2026-11-30T21:00:00-06:00"
     },
@@ -6445,7 +6481,7 @@
       "letter": "A+",
       "percent": 99.69,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "Refresh pending",
       "source": "ParentVUE",
       "as_of": "2026-11-30T21:00:00-06:00"
     },
@@ -6457,7 +6493,7 @@
       "letter": "A-",
       "percent": 90.28,
       "missing": 0,
-      "detail": "No change; Canvas 89.62",
+      "detail": "Canvas 89.62; Check-In #2 Missing",
       "source": "ParentVUE",
       "as_of": "2026-11-30T21:00:00-06:00"
     },
@@ -6469,7 +6505,7 @@
       "letter": "B",
       "percent": 87.0,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "Refresh pending",
       "source": "ParentVUE",
       "as_of": "2026-11-30T21:00:00-06:00"
     }
