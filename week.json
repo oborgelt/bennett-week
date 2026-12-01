@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-11-30T14:20:00-06:00",
+  "as_of": "2026-11-30T21:00:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -6381,6 +6381,11 @@
       "id": "after-school-2026-11-09T14:20:00",
       "as_of": "2026-11-09T14:20:00-06:00",
       "text": "After-school Mon 11/9 ~2:20pm CT PARTIAL: ParentVUE login blocked (autofill left password empty), so grade book, attendance, calendar and inbox NOT read live. Canvas LIVE unchanged (Eng 91.1, Web 94.23, Chem 100.2); Mask Project and LOTF Quiz #2 unsubmitted, no Missing labels; LOTF Quiz #3 due tonight 11:59pm. Gmail: 3DE reminder - Tue 11/10 Helzberg coaching, leave 2nd hr 8:40am to cafeteria; Thu 11/12 3DE club photos, leave 2nd hr 8:55am to Aux Gym. Attendance: Orin forwarded 'leave at 2:30p' (counseling), Shackelford replied pass issued. English agenda: finish Ch 9 by block day, Annotation Check #2 11/11-12, Quiz #4 Fri 11/13. oeband.com nothing new. No said-done, no discrepancy."
+    },
+    {
+      "id": "bedtime-2026-11-30T21:00:00",
+      "as_of": "2026-11-30T21:00:00-06:00",
+      "text": "Bedtime Mon 11/30 ~9pm CT NARROW, LIVE: ParentVUE (autofill login) unchanged vs 2:20 (Band 99, Soc 91, Web 95, Chem 97.3, S&C 99.69, Eng 90.28, Geo 87), 0 missing, inbox nothing new after Fillingham 11/29; Alerts not opened. Canvas unchanged (Eng 89.62, Web 94.64, Chem 97.29), no Missing labels, nothing due 12/1-12/4. Gmail nothing new after 2:20. Plaud no school content. No said-done, no discrepancy. Reminder: 10.3 CE Tue 12/1 for team winners (leave 2nd hr 9:15am)."
     }
   ],
   "grades": [
@@ -6392,9 +6397,9 @@
       "letter": "A+",
       "percent": 99.0,
       "missing": 0,
-      "detail": "No change at 2:20 check",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T14:20:00-06:00"
+      "as_of": "2026-11-30T21:00:00-06:00"
     },
     {
       "classId": "sociology",
@@ -6404,9 +6409,9 @@
       "letter": "A-",
       "percent": 91.0,
       "missing": 0,
-      "detail": "No change; PV updated 11/30",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T14:20:00-06:00"
+      "as_of": "2026-11-30T21:00:00-06:00"
     },
     {
       "classId": "web-design",
@@ -6416,9 +6421,9 @@
       "letter": "A",
       "percent": 95.0,
       "missing": 0,
-      "detail": "No change at 2:20 check",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T14:20:00-06:00"
+      "as_of": "2026-11-30T21:00:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -6428,9 +6433,9 @@
       "letter": "A",
       "percent": 97.3,
       "missing": 0,
-      "detail": "No change; Sig Figs Quiz graded",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T14:20:00-06:00"
+      "as_of": "2026-11-30T21:00:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -6440,9 +6445,9 @@
       "letter": "A+",
       "percent": 99.69,
       "missing": 0,
-      "detail": "No change at 2:20 check",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T14:20:00-06:00"
+      "as_of": "2026-11-30T21:00:00-06:00"
     },
     {
       "classId": "english-10",
@@ -6452,9 +6457,9 @@
       "letter": "A-",
       "percent": 90.28,
       "missing": 0,
-      "detail": "Canvas 89.62 after Helzberg graded",
+      "detail": "No change; Canvas 89.62",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T14:20:00-06:00"
+      "as_of": "2026-11-30T21:00:00-06:00"
     },
     {
       "classId": "geometry",
@@ -6464,9 +6469,9 @@
       "letter": "B",
       "percent": 87.0,
       "missing": 0,
-      "detail": "No change; PV updated 11/30",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T14:20:00-06:00"
+      "as_of": "2026-11-30T21:00:00-06:00"
     }
   ],
   "grade_history": [
@@ -7602,6 +7607,20 @@
       "as_of": "2026-11-29T21:00:00-06:00",
       "source": "ParentVUE",
       "note": "11/29 9pm live (Canvas: Chem 97.29, Web 94.64, Eng 90.09; Choice Book Check-In #2 still Missing on Canvas)",
+      "grades": {
+        "band": 99.0,
+        "sociology": 91.0,
+        "web-design": 95.0,
+        "chemistry": 97.3,
+        "strength-conditioning": 99.69,
+        "english-10": 90.28,
+        "geometry": 87.0
+      }
+    },
+    {
+      "as_of": "2026-11-30T21:00:00-06:00",
+      "source": "ParentVUE",
+      "note": "11/30 9pm live (Canvas: Chem 97.29, Web 94.64, Eng 89.62; no Missing labels)",
       "grades": {
         "band": 99.0,
         "sociology": 91.0,
