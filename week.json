@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-01T14:15:00-06:00",
+  "as_of": "2026-12-01T21:00:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -154,6 +154,22 @@
     }
   ],
   "events": [
+    {
+      "id": "s2-schedule-switch-1201",
+      "title": "S2 schedule: counselor moving Geometry to hour 5, dropping Honors World Geography, adding Graphic Design I (0.5 STEM credit)",
+      "date": "2026-12-01",
+      "kind": "info",
+      "source": "Rentfrow email 12/1 2:35pm",
+      "as_of": "2026-12-01T21:00:00-06:00"
+    },
+    {
+      "id": "chem-reading-q3-9-blockday-1202",
+      "title": "Chemistry: finish reading questions 3-9 (Savvas via ClassLink) before block day 12/2-12/3",
+      "date": "2026-12-02",
+      "kind": "homework",
+      "source": "Pfeiff Canvas announcement email 12/1 2:44pm",
+      "as_of": "2026-12-01T21:00:00-06:00"
+    },
     {
       "id": "counselor-s2-schedule-change-1211",
       "title": "Semester 2 schedule change request form closes after school Fri 12/11 (reopens 1/6, closes 1/11)",
@@ -5112,8 +5128,8 @@
       "discrepancy": false,
       "source": "canvas",
       "submitted_at": null,
-      "as_of": "2026-12-01T14:15:00-06:00",
-      "note": "Goodson. Canvas LIVE 11/28 9pm: -/5 labeled MISSING (due Fri 11/20 11:59pm). ParentVUE still shows English 0 missing. Bennett has not said it is done. | Canvas LIVE 11/30 2:20pm: shows -/5 with no Missing label now; PV 0 missing. | Canvas LIVE 12/1 2:15pm: Missing label is back (-/5). PV not read 12/1.",
+      "as_of": "2026-12-01T21:00:00-06:00",
+      "note": "Goodson. Canvas LIVE 11/28 9pm: -/5 labeled MISSING (due Fri 11/20 11:59pm). ParentVUE still shows English 0 missing. Bennett has not said it is done. | Canvas LIVE 11/30 2:20pm: shows -/5 with no Missing label now; PV 0 missing. | Canvas LIVE 12/1 2:15pm: Missing label is back (-/5). PV not read 12/1. | Canvas LIVE 12/1 9pm: still Missing -/5; PV shows 0 missing.",
       "followup": {
         "due_by": null,
         "email_draft": null,
@@ -5644,6 +5660,11 @@
     }
   ],
   "notes": [
+    {
+      "id": "bedtime-2026-12-01T21:00:00",
+      "as_of": "2026-12-01T21:00:00-06:00",
+      "text": "Tue 12/1 ~9pm CT NARROW: ParentVUE LIVE (autofill, 1st try) all unchanged (Band 99, Soc 91, Web 95, Chem 97.3, S&C 99.69, Eng 90.28, Geo 87), 0 missing; PV inbox only Rentfrow 12/1 + Fillingham 11/29. Canvas LIVE unchanged (Eng 89.62 w/ Check-In #2 Missing, Web 94.64, Chem 97.29); nothing due 12/2-12/4 on Canvas, nothing graded today. Gmail NEW: Rentfrow Schedule Change thread 2:19-2:35pm (Geometry to hr 5 for tennis, drop Honors World Geo, add Graphic Design I; counselor making the switch; Orin reacted 2:59pm); Pfeiff Chem reminder 2:44pm: reading Q3-9 before block day. No said-done from Bennett, no discrepancy."
+    },
     {
       "id": "after-school-2026-12-01T14:10:00",
       "as_of": "2026-12-01T14:15:00-06:00",
@@ -6433,9 +6454,9 @@
       "letter": "A+",
       "percent": 99.0,
       "missing": 0,
-      "detail": "Refresh pending",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T21:00:00-06:00"
+      "as_of": "2026-12-01T21:00:00-06:00"
     },
     {
       "classId": "sociology",
@@ -6445,9 +6466,9 @@
       "letter": "A-",
       "percent": 91.0,
       "missing": 0,
-      "detail": "Refresh pending",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T21:00:00-06:00"
+      "as_of": "2026-12-01T21:00:00-06:00"
     },
     {
       "classId": "web-design",
@@ -6457,9 +6478,9 @@
       "letter": "A",
       "percent": 95.0,
       "missing": 0,
-      "detail": "Canvas 94.64 unchanged 12/1",
+      "detail": "No change; Canvas 94.64",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T21:00:00-06:00"
+      "as_of": "2026-12-01T21:00:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -6469,9 +6490,9 @@
       "letter": "A",
       "percent": 97.3,
       "missing": 0,
-      "detail": "Canvas 97.29 unchanged 12/1",
+      "detail": "No change; Canvas 97.29",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T21:00:00-06:00"
+      "as_of": "2026-12-01T21:00:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -6481,9 +6502,9 @@
       "letter": "A+",
       "percent": 99.69,
       "missing": 0,
-      "detail": "Refresh pending",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T21:00:00-06:00"
+      "as_of": "2026-12-01T21:00:00-06:00"
     },
     {
       "classId": "english-10",
@@ -6495,7 +6516,7 @@
       "missing": 0,
       "detail": "Canvas 89.62; Check-In #2 Missing",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T21:00:00-06:00"
+      "as_of": "2026-12-01T21:00:00-06:00"
     },
     {
       "classId": "geometry",
@@ -6505,9 +6526,9 @@
       "letter": "B",
       "percent": 87.0,
       "missing": 0,
-      "detail": "Refresh pending",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-11-30T21:00:00-06:00"
+      "as_of": "2026-12-01T21:00:00-06:00"
     }
   ],
   "grade_history": [
