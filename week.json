@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-01T21:00:00-06:00",
+  "as_of": "2026-12-02T14:20:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -5439,19 +5439,19 @@
       "id": "web-4-14-1130",
       "title": "Web Design: 4.14 Image Manipulation",
       "due": "2026-11-30T09:20:00",
-      "status": "open",
+      "status": "graded",
       "points": 41,
       "late": false,
       "submitted_at": null,
       "source": "canvas",
-      "note": "Linn. Due first day back; usually finished in class.",
+      "note": "Linn. Due first day back; usually finished in class. Canvas email: graded Wed 12/2 8:20am CT (score not in email).",
       "canvas": {
         "status": "open",
         "points": 41,
         "score": null,
         "submitted_at": null
       },
-      "school_status": "open",
+      "school_status": "graded",
       "student_status": null,
       "discrepancy": false,
       "followup": {
@@ -5460,25 +5460,26 @@
         "email_sent": false
       },
       "score": null,
-      "graded_at": null
+      "graded_at": "2026-12-02T08:20:00-06:00",
+      "as_of": "2026-12-02T14:20:00-06:00"
     },
     {
       "id": "web-4-15-1130",
       "title": "Web Design: 4.15 Animation",
       "due": "2026-11-30T09:20:00",
-      "status": "open",
+      "status": "graded",
       "points": 19,
       "late": false,
       "submitted_at": null,
       "source": "canvas",
-      "note": "Linn. Due first day back; usually finished in class.",
+      "note": "Linn. Due first day back; usually finished in class. Canvas email: graded Wed 12/2 8:23am CT (score not in email).",
       "canvas": {
         "status": "open",
         "points": 19,
         "score": null,
         "submitted_at": null
       },
-      "school_status": "open",
+      "school_status": "graded",
       "student_status": null,
       "discrepancy": false,
       "followup": {
@@ -5487,25 +5488,26 @@
         "email_sent": false
       },
       "score": null,
-      "graded_at": null
+      "graded_at": "2026-12-02T08:23:00-06:00",
+      "as_of": "2026-12-02T14:20:00-06:00"
     },
     {
       "id": "web-4-16-1130",
       "title": "Web Design: 4.16 Interaction",
       "due": "2026-11-30T09:20:00",
-      "status": "open",
+      "status": "graded",
       "points": 27,
       "late": false,
       "submitted_at": null,
       "source": "canvas",
-      "note": "Linn. Due first day back; usually finished in class.",
+      "note": "Linn. Due first day back; usually finished in class. Canvas email: graded Wed 12/2 8:24am CT (score not in email).",
       "canvas": {
         "status": "open",
         "points": 27,
         "score": null,
         "submitted_at": null
       },
-      "school_status": "open",
+      "school_status": "graded",
       "student_status": null,
       "discrepancy": false,
       "followup": {
@@ -5514,25 +5516,26 @@
         "email_sent": false
       },
       "score": null,
-      "graded_at": null
+      "graded_at": "2026-12-02T08:24:00-06:00",
+      "as_of": "2026-12-02T14:20:00-06:00"
     },
     {
       "id": "web-4-17-1130",
       "title": "Web Design: 4.17 Advanced HTML and CSS Quiz",
       "due": "2026-11-30T09:20:00",
-      "status": "open",
+      "status": "graded",
       "points": 12,
       "late": false,
       "submitted_at": null,
       "source": "canvas",
-      "note": "Linn. Due first day back; usually finished in class.",
+      "note": "Linn. Due first day back; usually finished in class. Canvas email: graded Wed 12/2 8:26am CT (score not in email).",
       "canvas": {
         "status": "open",
         "points": 12,
         "score": null,
         "submitted_at": null
       },
-      "school_status": "open",
+      "school_status": "graded",
       "student_status": null,
       "discrepancy": false,
       "followup": {
@@ -5541,7 +5544,8 @@
         "email_sent": false
       },
       "score": null,
-      "graded_at": null
+      "graded_at": "2026-12-02T08:26:00-06:00",
+      "as_of": "2026-12-02T14:20:00-06:00"
     },
     {
       "id": "eng-10-3-team-resp-graded",
@@ -5660,6 +5664,11 @@
     }
   ],
   "notes": [
+    {
+      "id": "after-school-2026-12-02T14:10:00",
+      "as_of": "2026-12-02T14:20:00-06:00",
+      "text": "Wed 12/2 ~2:20pm CT PARTIAL: ParentVUE NOT read (login page, no vault values available, autofill empty; no attempt). Canvas NOT read (no session, no vault login). Grade rows stay at the 12/1 9pm live read. Gmail NEW: Linn Web Design graded 4.14 Image Manipulation 8:20am, 4.15 Animation 8:23am, 4.16 Interaction 8:24am, 4.17 Advanced HTML and CSS Quiz 8:26am (no scores in emails). Nothing else new from school. oeband: no dated items, payments page unchanged. English sheet: 12/2-12/3 Practice ACT; 12/4 new seats + LOTF one-pager; Choice Book Project due 12/11. OE homepage: no events listed. Dad time thru Thu 12/3 4:30pm. No said-done from Bennett, no discrepancy."
+    },
     {
       "id": "bedtime-2026-12-01T21:00:00",
       "as_of": "2026-12-01T21:00:00-06:00",
