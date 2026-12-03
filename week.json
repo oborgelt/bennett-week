@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-02T14:20:00-06:00",
+  "as_of": "2026-12-02T21:00:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -5119,17 +5119,17 @@
       "title": "English: Choice Book Check-In #2",
       "classId": "english-10",
       "due": "2026-11-20T23:59:00",
-      "status": "missing",
-      "school_status": "missing",
+      "status": "graded",
+      "school_status": "graded",
       "student_status": null,
-      "score": null,
+      "score": "0/5",
       "points": 5,
       "late": false,
       "discrepancy": false,
       "source": "canvas",
       "submitted_at": null,
-      "as_of": "2026-12-01T21:00:00-06:00",
-      "note": "Goodson. Canvas LIVE 11/28 9pm: -/5 labeled MISSING (due Fri 11/20 11:59pm). ParentVUE still shows English 0 missing. Bennett has not said it is done. | Canvas LIVE 11/30 2:20pm: shows -/5 with no Missing label now; PV 0 missing. | Canvas LIVE 12/1 2:15pm: Missing label is back (-/5). PV not read 12/1. | Canvas LIVE 12/1 9pm: still Missing -/5; PV shows 0 missing.",
+      "as_of": "2026-12-02T21:00:00-06:00",
+      "note": "Goodson. Canvas LIVE 11/28 9pm: -/5 labeled MISSING (due Fri 11/20 11:59pm). ParentVUE still shows English 0 missing. Bennett has not said it is done. | Canvas LIVE 11/30 2:20pm: shows -/5 with no Missing label now; PV 0 missing. | Canvas LIVE 12/1 2:15pm: Missing label is back (-/5). PV not read 12/1. | Canvas LIVE 12/1 9pm: still Missing -/5; PV shows 0 missing. | Canvas LIVE 12/2 9pm: GRADED 0/5 (Gmail graded 12/2 2:25pm), no Missing label, no submission. Bennett has not said it is done.",
       "followup": {
         "due_by": null,
         "email_draft": null,
@@ -5137,7 +5137,8 @@
       },
       "canvas": {
         "as_of": "2026-10-23T14:20:00"
-      }
+      },
+      "graded_at": "2026-12-02T14:25:00"
     },
     {
       "id": "eng-choicebook-project-1211",
@@ -5664,6 +5665,11 @@
     }
   ],
   "notes": [
+    {
+      "id": "bedtime-2026-12-02T21:00:00",
+      "as_of": "2026-12-02T21:00:00-06:00",
+      "text": "Wed 12/2 ~9pm CT NARROW: ParentVUE LIVE (autofill, 1st try) all unchanged (Band 99, Soc 91, Web 95, Chem 97.3, S&C 99.69, Eng 90.28, Geo 87), 0 missing; PV inbox nothing new after Rentfrow 12/1; Alerts not readable. Canvas LIVE: Eng 89.62 to 88.71 (Choice Book Check-In #2 graded 0/5 at 2:25pm, no Missing label); Web 94.64 to 95.22 (4.14-4.17 graded 8:20-8:26am); Chem 97.29 unchanged, Mole Ratio not in gradebook. Gmail NEW after 2:20: only Goodson Check-In #2 graded 2:25pm. No Plaud/said-done from Bennett, no discrepancy."
+    },
     {
       "id": "after-school-2026-12-02T14:10:00",
       "as_of": "2026-12-02T14:20:00-06:00",
@@ -6465,7 +6471,7 @@
       "missing": 0,
       "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-01T21:00:00-06:00"
+      "as_of": "2026-12-02T21:00:00-06:00"
     },
     {
       "classId": "sociology",
@@ -6477,7 +6483,7 @@
       "missing": 0,
       "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-01T21:00:00-06:00"
+      "as_of": "2026-12-02T21:00:00-06:00"
     },
     {
       "classId": "web-design",
@@ -6487,9 +6493,9 @@
       "letter": "A",
       "percent": 95.0,
       "missing": 0,
-      "detail": "No change; Canvas 94.64",
+      "detail": "No change; Canvas 95.22",
       "source": "ParentVUE",
-      "as_of": "2026-12-01T21:00:00-06:00"
+      "as_of": "2026-12-02T21:00:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -6501,7 +6507,7 @@
       "missing": 0,
       "detail": "No change; Canvas 97.29",
       "source": "ParentVUE",
-      "as_of": "2026-12-01T21:00:00-06:00"
+      "as_of": "2026-12-02T21:00:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -6513,7 +6519,7 @@
       "missing": 0,
       "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-01T21:00:00-06:00"
+      "as_of": "2026-12-02T21:00:00-06:00"
     },
     {
       "classId": "english-10",
@@ -6523,9 +6529,9 @@
       "letter": "A-",
       "percent": 90.28,
       "missing": 0,
-      "detail": "Canvas 89.62; Check-In #2 Missing",
+      "detail": "Canvas 88.71; Check-In #2 graded 0/5",
       "source": "ParentVUE",
-      "as_of": "2026-12-01T21:00:00-06:00"
+      "as_of": "2026-12-02T21:00:00-06:00"
     },
     {
       "classId": "geometry",
@@ -6537,7 +6543,7 @@
       "missing": 0,
       "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-01T21:00:00-06:00"
+      "as_of": "2026-12-02T21:00:00-06:00"
     }
   ],
   "grade_history": [
@@ -7687,6 +7693,20 @@
       "as_of": "2026-11-30T21:00:00-06:00",
       "source": "ParentVUE",
       "note": "11/30 9pm live (Canvas: Chem 97.29, Web 94.64, Eng 89.62; no Missing labels)",
+      "grades": {
+        "band": 99.0,
+        "sociology": 91.0,
+        "web-design": 95.0,
+        "chemistry": 97.3,
+        "strength-conditioning": 99.69,
+        "english-10": 90.28,
+        "geometry": 87.0
+      }
+    },
+    {
+      "as_of": "2026-12-02T21:00:00-06:00",
+      "source": "ParentVUE",
+      "note": "12/2 9pm live (Canvas: Chem 97.29, Web 95.22, Eng 88.71; Check-In #2 graded 0/5, no Missing labels)",
       "grades": {
         "band": 99.0,
         "sociology": 91.0,
