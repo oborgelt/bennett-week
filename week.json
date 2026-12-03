@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-02T21:00:00-06:00",
+  "as_of": "2026-12-03T14:20:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -154,6 +154,30 @@
     }
   ],
   "events": [
+    {
+      "id": "oe-sportsmanship-policy-1203",
+      "title": "Sunflower League sportsmanship policy for students/parents/fans starts with winter home events",
+      "date": "2026-12-03",
+      "kind": "info",
+      "source": "Wolgast email 12/3 2:02pm",
+      "as_of": "2026-12-03T14:20:00-06:00"
+    },
+    {
+      "id": "eng-choicebook-project-due-1209",
+      "title": "English: Choice Book Project due (agenda: due 12/8 night/12/9; presentations 12/9-12/10)",
+      "date": "2026-12-09",
+      "kind": "deadline",
+      "source": "English Daily Agendas sheet 12/3",
+      "as_of": "2026-12-03T14:20:00-06:00"
+    },
+    {
+      "id": "eng-ondemand-argument-1204",
+      "title": "English: argument writing on-demand turned in by end of hour (1st & 6th period)",
+      "date": "2026-12-04",
+      "kind": "test",
+      "source": "English Daily Agendas sheet 12/3",
+      "as_of": "2026-12-03T14:20:00-06:00"
+    },
     {
       "id": "s2-schedule-switch-1201",
       "title": "S2 schedule: counselor moving Geometry to hour 5, dropping Honors World Geography, adding Graphic Design I (0.5 STEM credit)",
@@ -5128,8 +5152,8 @@
       "discrepancy": false,
       "source": "canvas",
       "submitted_at": null,
-      "as_of": "2026-12-02T21:00:00-06:00",
-      "note": "Goodson. Canvas LIVE 11/28 9pm: -/5 labeled MISSING (due Fri 11/20 11:59pm). ParentVUE still shows English 0 missing. Bennett has not said it is done. | Canvas LIVE 11/30 2:20pm: shows -/5 with no Missing label now; PV 0 missing. | Canvas LIVE 12/1 2:15pm: Missing label is back (-/5). PV not read 12/1. | Canvas LIVE 12/1 9pm: still Missing -/5; PV shows 0 missing. | Canvas LIVE 12/2 9pm: GRADED 0/5 (Gmail graded 12/2 2:25pm), no Missing label, no submission. Bennett has not said it is done.",
+      "as_of": "2026-12-03T14:20:00-06:00",
+      "note": "Goodson. Canvas LIVE 11/28 9pm: -/5 labeled MISSING (due Fri 11/20 11:59pm). ParentVUE still shows English 0 missing. Bennett has not said it is done. | Canvas LIVE 11/30 2:20pm: shows -/5 with no Missing label now; PV 0 missing. | Canvas LIVE 12/1 2:15pm: Missing label is back (-/5). PV not read 12/1. | Canvas LIVE 12/1 9pm: still Missing -/5; PV shows 0 missing. | Canvas LIVE 12/2 9pm: GRADED 0/5 (Gmail graded 12/2 2:25pm), no Missing label, no submission. Bennett has not said it is done. | Gmail: regraded Thu 12/3 7:46am; Canvas Eng total rose 88.71 to 89.54 (score not opened).",
       "followup": {
         "due_by": null,
         "email_draft": null,
@@ -5665,6 +5689,11 @@
     }
   ],
   "notes": [
+    {
+      "id": "after-school-2026-12-03T14:10:00",
+      "as_of": "2026-12-03T14:20:00-06:00",
+      "text": "Thu 12/3 ~2:20pm CT FULL LIVE: ParentVUE (autofill, 1st try) Band 99, Soc 91 (updated 12/3), Web 95, Chem 97.3, S&C 99.69, Eng 90.28 to 90.19 (updated 12/3), Geo 87; 0 missing. PV inbox nothing newer than Rentfrow 12/1; attendance/alerts not readable. Canvas LIVE: Eng 88.71 to 89.54, Web 95.22, Chem 97.29; no newly published class; To Do/announcements not read. Gmail NEW: Goodson Choice Book Check-In #2 regraded 7:46am; Helzberg Slide Deck graded 11:53am (no scores); Wolgast sportsmanship policy 2:02pm. oeband dynamic content did not render; payments page unchanged. English sheet: 12/4 on-demand argument essay due end of hour; Choice Book Project presentations 12/9-12/10. OE homepage 12/3-12/4: Orchestra concert, basketball only. Handoff to Mom 4:30pm today through Sun 6pm; Fri 6:50am combined band rehearsal is on Mom time. No said-done from Bennett, no discrepancy."
+    },
     {
       "id": "bedtime-2026-12-02T21:00:00",
       "as_of": "2026-12-02T21:00:00-06:00",
@@ -6469,9 +6498,9 @@
       "letter": "A+",
       "percent": 99.0,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "No change",
       "source": "ParentVUE",
-      "as_of": "2026-12-02T21:00:00-06:00"
+      "as_of": "2026-12-03T14:20:00-06:00"
     },
     {
       "classId": "sociology",
@@ -6481,9 +6510,9 @@
       "letter": "A-",
       "percent": 91.0,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "Updated 12/3, still 91",
       "source": "ParentVUE",
-      "as_of": "2026-12-02T21:00:00-06:00"
+      "as_of": "2026-12-03T14:20:00-06:00"
     },
     {
       "classId": "web-design",
@@ -6495,7 +6524,7 @@
       "missing": 0,
       "detail": "No change; Canvas 95.22",
       "source": "ParentVUE",
-      "as_of": "2026-12-02T21:00:00-06:00"
+      "as_of": "2026-12-03T14:20:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -6507,7 +6536,7 @@
       "missing": 0,
       "detail": "No change; Canvas 97.29",
       "source": "ParentVUE",
-      "as_of": "2026-12-02T21:00:00-06:00"
+      "as_of": "2026-12-03T14:20:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -6517,9 +6546,9 @@
       "letter": "A+",
       "percent": 99.69,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "No change",
       "source": "ParentVUE",
-      "as_of": "2026-12-02T21:00:00-06:00"
+      "as_of": "2026-12-03T14:20:00-06:00"
     },
     {
       "classId": "english-10",
@@ -6527,11 +6556,11 @@
       "period": "P6",
       "teacher": "Amanda Goodson / Carl",
       "letter": "A-",
-      "percent": 90.28,
+      "percent": 90.19,
       "missing": 0,
-      "detail": "Canvas 88.71; Check-In #2 graded 0/5",
+      "detail": "Canvas 89.54; Helzberg Deck graded",
       "source": "ParentVUE",
-      "as_of": "2026-12-02T21:00:00-06:00"
+      "as_of": "2026-12-03T14:20:00-06:00"
     },
     {
       "classId": "geometry",
@@ -6541,9 +6570,9 @@
       "letter": "B",
       "percent": 87.0,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "No change",
       "source": "ParentVUE",
-      "as_of": "2026-12-02T21:00:00-06:00"
+      "as_of": "2026-12-03T14:20:00-06:00"
     }
   ],
   "grade_history": [
@@ -7714,6 +7743,20 @@
         "chemistry": 97.3,
         "strength-conditioning": 99.69,
         "english-10": 90.28,
+        "geometry": 87.0
+      }
+    },
+    {
+      "as_of": "2026-12-03T14:20:00-06:00",
+      "source": "ParentVUE",
+      "note": "12/3 2:20pm live (Canvas: Eng 89.54 up from 88.71 after Check-In #2 regraded 7:46am + Helzberg Slide Deck graded 11:53am; Web 95.22; Chem 97.29)",
+      "grades": {
+        "band": 99.0,
+        "sociology": 91.0,
+        "web-design": 95.0,
+        "chemistry": 97.3,
+        "strength-conditioning": 99.69,
+        "english-10": 90.19,
         "geometry": 87.0
       }
     }
