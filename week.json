@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-03T14:20:00-06:00",
+  "as_of": "2026-12-03T21:00:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -2611,6 +2611,14 @@
       "kind": "fee",
       "source": "Gmail (Bob Rogers Travel reminder 11/28)",
       "as_of": "2026-11-28T14:20:00-06:00"
+    },
+    {
+      "id": "geo-q2-missing-deadline-1214",
+      "title": "Geometry: all Q2 missing work due Mon 12/14 11:59pm (Foster class notice; Bennett has 0 missing)",
+      "date": "2026-12-14",
+      "kind": "deadline",
+      "source": "Gmail/ParentVUE inbox (Foster 12/3 4:59pm)",
+      "as_of": "2026-12-03T21:00:00-06:00"
     }
   ],
   "work": [
@@ -6487,6 +6495,11 @@
       "id": "bedtime-2026-11-30T21:00:00",
       "as_of": "2026-11-30T21:00:00-06:00",
       "text": "Bedtime Mon 11/30 ~9pm CT NARROW, LIVE: ParentVUE (autofill login) unchanged vs 2:20 (Band 99, Soc 91, Web 95, Chem 97.3, S&C 99.69, Eng 90.28, Geo 87), 0 missing, inbox nothing new after Fillingham 11/29; Alerts not opened. Canvas unchanged (Eng 89.62, Web 94.64, Chem 97.29), no Missing labels, nothing due 12/1-12/4. Gmail nothing new after 2:20. Plaud no school content. No said-done, no discrepancy. Reminder: 10.3 CE Tue 12/1 for team winners (leave 2nd hr 9:15am)."
+    },
+    {
+      "id": "bedtime-2026-12-03T21:00:00",
+      "as_of": "2026-12-03T21:00:00-06:00",
+      "text": "Bedtime Thu 12/3 ~9pm CT NARROW, LIVE: ParentVUE (autofill login) unchanged vs 2:20 (Band 99, Soc 91, Web 95, Chem 97.3, S&C 99.69, Eng 90.19, Geo 87), 0 missing; Alerts not opened. Canvas unchanged (Eng 89.54, Web 95.22, Chem 97.29), no Missing/Late labels; nothing due 12/4 on Canvas planner (English on-demand essay 12/4 is in-class per agenda). New mail: Foster Geometry class-wide notice 4:59pm - Q2 missing work due Mon 12/14 11:59pm, no late work after; SchoolCafe lunch AutoPay $104 8:35pm. Plaud no school content. No said-done, no discrepancy."
     }
   ],
   "grades": [
@@ -6498,9 +6511,9 @@
       "letter": "A+",
       "percent": 99.0,
       "missing": 0,
-      "detail": "No change",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T14:20:00-06:00"
+      "as_of": "2026-12-03T21:00:00-06:00"
     },
     {
       "classId": "sociology",
@@ -6510,9 +6523,9 @@
       "letter": "A-",
       "percent": 91.0,
       "missing": 0,
-      "detail": "Updated 12/3, still 91",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T14:20:00-06:00"
+      "as_of": "2026-12-03T21:00:00-06:00"
     },
     {
       "classId": "web-design",
@@ -6522,9 +6535,9 @@
       "letter": "A",
       "percent": 95.0,
       "missing": 0,
-      "detail": "No change; Canvas 95.22",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T14:20:00-06:00"
+      "as_of": "2026-12-03T21:00:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -6534,9 +6547,9 @@
       "letter": "A",
       "percent": 97.3,
       "missing": 0,
-      "detail": "No change; Canvas 97.29",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T14:20:00-06:00"
+      "as_of": "2026-12-03T21:00:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -6546,9 +6559,9 @@
       "letter": "A+",
       "percent": 99.69,
       "missing": 0,
-      "detail": "No change",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T14:20:00-06:00"
+      "as_of": "2026-12-03T21:00:00-06:00"
     },
     {
       "classId": "english-10",
@@ -6558,9 +6571,9 @@
       "letter": "A-",
       "percent": 90.19,
       "missing": 0,
-      "detail": "Canvas 89.54; Helzberg Deck graded",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T14:20:00-06:00"
+      "as_of": "2026-12-03T21:00:00-06:00"
     },
     {
       "classId": "geometry",
@@ -6570,9 +6583,9 @@
       "letter": "B",
       "percent": 87.0,
       "missing": 0,
-      "detail": "No change",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T14:20:00-06:00"
+      "as_of": "2026-12-03T21:00:00-06:00"
     }
   ],
   "grade_history": [
@@ -7750,6 +7763,20 @@
       "as_of": "2026-12-03T14:20:00-06:00",
       "source": "ParentVUE",
       "note": "12/3 2:20pm live (Canvas: Eng 89.54 up from 88.71 after Check-In #2 regraded 7:46am + Helzberg Slide Deck graded 11:53am; Web 95.22; Chem 97.29)",
+      "grades": {
+        "band": 99.0,
+        "sociology": 91.0,
+        "web-design": 95.0,
+        "chemistry": 97.3,
+        "strength-conditioning": 99.69,
+        "english-10": 90.19,
+        "geometry": 87.0
+      }
+    },
+    {
+      "as_of": "2026-12-03T21:00:00-06:00",
+      "source": "ParentVUE",
+      "note": "12/3 9pm live, unchanged (Canvas Eng 89.54, Web 95.22, Chem 97.29)",
       "grades": {
         "band": 99.0,
         "sociology": 91.0,
