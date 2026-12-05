@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-04T14:20:00-06:00",
+  "as_of": "2026-12-04T21:00:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -5722,6 +5722,11 @@
   ],
   "notes": [
     {
+      "id": "bedtime-2026-12-04T21:00:00",
+      "as_of": "2026-12-04T21:00:00-06:00",
+      "text": "Fri 12/4 ~9pm CT NARROW LIVE: ParentVUE (autofill, 1st try) Band 99, Soc 91, Web 95, Chem 97.3, S&C 99.69 to 98.29 (updated 12/4), Eng 90.19, Geo 87; 0 missing. PV inbox new since 12/1: Foster Geometry Grades msg 12/3 4:59pm, Two-Year Academies last day 12/4 2:12pm; Alerts not readable. Canvas LIVE unchanged (Eng 91.88, Web 95.22, Chem 97.29); To Do empty. Correction to 2:20: Chem Molar Conversions Practice shows file upload 11/19 12:00, ungraded -/5, not missing. Choice Book Check-In #2 now 5/5 (late submit 12/2 9pm). Gmail NEW after 2:20: Wolgast Support Our Hawks (Unified Sports Las Vegas fundraiser) 3:34pm. No said-done from Bennett, no discrepancy. Mom time through Sun 6pm."
+    },
+    {
       "id": "after-school-2026-12-04T14:10:00",
       "as_of": "2026-12-04T14:20:00-06:00",
       "text": "Fri 12/4 ~2:20pm CT PARTIAL: ParentVUE login page, no vault values, autofill left password empty, so not read (Orin computer offline); PV rows stay at 12/3 9pm live. Canvas LIVE: Eng 91.88 (from 89.54), Annotation Check 7-12 regraded 12/12 at 1:44pm; Mask 28/30, LOTF Q3 8/10, Q4 10/10; Choice Book Project -/30 due 12/10, Q2 Journal -/50 due 12/11. Web 95.22 (5.1/5.2 due 12/15). Chem 97.29; Molar Conversions Practice (due 11/19) shows no submission and no score, no Missing label. Gmail NEW: Goodson regrade 1:44pm; district 2027-28 boundary proposal (McMullen 12/3 evening); SchoolCafe lunch balance $19 at 7:10am. oeband: District Band Festival Sat 12/5 at Blue Valley HS; Winter Concert Mon 12/7 7:30pm; Pep Band Thu 12/10 6-8pm. English sheet: 12/7-12/8 Choice Book work time, presentations 12/9-12/10, 12/11 10.4 Case Launch, finals 12/16-12/18. Mom time through Sun 6pm. No said-done from Bennett, no discrepancy."
@@ -6542,7 +6547,7 @@
       "missing": 0,
       "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T21:00:00-06:00"
+      "as_of": "2026-12-04T21:00:00-06:00"
     },
     {
       "classId": "sociology",
@@ -6554,7 +6559,7 @@
       "missing": 0,
       "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T21:00:00-06:00"
+      "as_of": "2026-12-04T21:00:00-06:00"
     },
     {
       "classId": "web-design",
@@ -6566,7 +6571,7 @@
       "missing": 0,
       "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T21:00:00-06:00"
+      "as_of": "2026-12-04T21:00:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -6578,7 +6583,7 @@
       "missing": 0,
       "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T21:00:00-06:00"
+      "as_of": "2026-12-04T21:00:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -6586,11 +6591,11 @@
       "period": "P5",
       "teacher": "Pauly",
       "letter": "A+",
-      "percent": 99.69,
+      "percent": 98.29,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "Updated 12/4, down from 99.69",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T21:00:00-06:00"
+      "as_of": "2026-12-04T21:00:00-06:00"
     },
     {
       "classId": "english-10",
@@ -6600,9 +6605,9 @@
       "letter": "A-",
       "percent": 91.88,
       "missing": 0,
-      "detail": "Annotation 7-12 regraded 12/12",
+      "detail": "No change at 9pm check",
       "source": "Canvas",
-      "as_of": "2026-12-04T14:20:00-06:00"
+      "as_of": "2026-12-04T21:00:00-06:00"
     },
     {
       "classId": "geometry",
@@ -6614,7 +6619,7 @@
       "missing": 0,
       "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-03T21:00:00-06:00"
+      "as_of": "2026-12-04T21:00:00-06:00"
     }
   ],
   "grade_history": [
@@ -7826,6 +7831,20 @@
         "web-design": 95.0,
         "chemistry": 97.3,
         "strength-conditioning": 99.69,
+        "english-10": 91.88,
+        "geometry": 87.0
+      }
+    },
+    {
+      "as_of": "2026-12-04T21:00:00-06:00",
+      "source": "ParentVUE+Canvas",
+      "note": "12/4 9pm live both: PV S&C 99.69 to 98.29 (updated 12/4); others unchanged (PV Eng 90.19, Canvas Eng 91.88, Web 95.22, Chem 97.29). 0 missing.",
+      "grades": {
+        "band": 99.0,
+        "sociology": 91.0,
+        "web-design": 95.0,
+        "chemistry": 97.3,
+        "strength-conditioning": 98.29,
         "english-10": 91.88,
         "geometry": 87.0
       }
