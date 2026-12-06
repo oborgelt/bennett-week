@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-05T20:55:00-06:00",
+  "as_of": "2026-12-06T14:20:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -154,6 +154,22 @@
     }
   ],
   "events": [
+    {
+      "id": "winter-break-1221",
+      "title": "No School: Winter Break 12/21 through 1/1",
+      "date": "2026-12-21",
+      "kind": "no-school",
+      "source": "District calendar 12/6",
+      "as_of": "2026-12-06T14:20:00-06:00"
+    },
+    {
+      "id": "district-finals-1218-halfday",
+      "title": "HS Finals 12/16 (7:40-2:40), 12/17 + 12/18 (7:40-10:55); 12/18 grades 9-12 half day",
+      "date": "2026-12-16",
+      "kind": "test",
+      "source": "District calendar 12/6",
+      "as_of": "2026-12-06T14:20:00-06:00"
+    },
     {
       "id": "band-district-festival-1205",
       "title": "Band: District Band Festival, all day, Blue Valley HS (oeband calendar)",
@@ -5721,6 +5737,11 @@
     }
   ],
   "notes": [
+    {
+      "id": "after-school-2026-12-06T14:10:00",
+      "as_of": "2026-12-06T14:20:00-06:00",
+      "text": "Sun 12/6 ~2:20pm CT FULL LIVE (weekend): ParentVUE (autofill, 1st try) unchanged: Band 99, Soc 91, Web 95, Chem 97.3, S&C 98.29, Eng 90.19, Geo 87; 0 missing. PV inbox nothing after 12/4; Alerts only 7/1; attendance nothing after 12/4. Canvas LIVE unchanged: Eng 91.88, Web 95.22, Chem 97.29; no Missing; no new courses or announcements. Due: Eng Choice Book Project 12/10 11:59pm, Q2 Journal 12/11 11:59pm (sheet puts presentations 12/11); Web 5.1/5.2 12/15. Gmail: only Lightspeed weekly report and photo promos. oeband: Winter Concert Mon 12/7 7:30pm, Exec Board 12/8 7pm, Pep Band 12/10 6-8pm; payments unchanged. District: finals 12/16-12/18, winter break 12/21-1/1. Plaud: no recordings, no said-done, no discrepancy. Nothing new; stayed quiet."
+    },
     "Bedtime 2026-12-05 ~8:55pm CT NARROW LIVE (Sat): ParentVUE (autofill) + Canvas unchanged vs 2:20; 0 missing; no new PV inbox or school Gmail. Due: Eng Choice Book Project 12/10, Q2 Journal 12/11 (unsubmitted, not late).",
     {
       "id": "after-school-2026-12-05T14:10:00",
@@ -6551,9 +6572,9 @@
       "letter": "A+",
       "percent": 99.0,
       "missing": 0,
-      "detail": "No change at Sat 9pm check",
+      "detail": "No change at Sun 2:20 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-05T20:55:00-06:00"
+      "as_of": "2026-12-06T14:20:00-06:00"
     },
     {
       "classId": "sociology",
@@ -6563,9 +6584,9 @@
       "letter": "A-",
       "percent": 91.0,
       "missing": 0,
-      "detail": "No change at Sat 9pm check",
+      "detail": "No change at Sun 2:20 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-05T20:55:00-06:00"
+      "as_of": "2026-12-06T14:20:00-06:00"
     },
     {
       "classId": "web-design",
@@ -6575,9 +6596,9 @@
       "letter": "A",
       "percent": 95.0,
       "missing": 0,
-      "detail": "No change at Sat 9pm check",
+      "detail": "No change at Sun 2:20 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-05T20:55:00-06:00"
+      "as_of": "2026-12-06T14:20:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -6587,9 +6608,9 @@
       "letter": "A",
       "percent": 97.3,
       "missing": 0,
-      "detail": "No change at Sat 9pm check",
+      "detail": "No change at Sun 2:20 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-05T20:55:00-06:00"
+      "as_of": "2026-12-06T14:20:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -6599,9 +6620,9 @@
       "letter": "A+",
       "percent": 98.29,
       "missing": 0,
-      "detail": "No change at Sat 9pm check",
+      "detail": "No change at Sun 2:20 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-05T20:55:00-06:00"
+      "as_of": "2026-12-06T14:20:00-06:00"
     },
     {
       "classId": "english-10",
@@ -6611,9 +6632,9 @@
       "letter": "A-",
       "percent": 91.88,
       "missing": 0,
-      "detail": "No change at Sat 9pm check",
+      "detail": "No change at Sun 2:20 check",
       "source": "Canvas",
-      "as_of": "2026-12-05T20:55:00-06:00"
+      "as_of": "2026-12-06T14:20:00-06:00"
     },
     {
       "classId": "geometry",
@@ -6623,9 +6644,9 @@
       "letter": "B",
       "percent": 87.0,
       "missing": 0,
-      "detail": "No change at Sat 9pm check",
+      "detail": "No change at Sun 2:20 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-05T20:55:00-06:00"
+      "as_of": "2026-12-06T14:20:00-06:00"
     }
   ],
   "grade_history": [
