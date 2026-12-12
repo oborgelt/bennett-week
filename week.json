@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-11T21:00:00-06:00",
+  "as_of": "2026-12-12T14:20:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -154,6 +154,14 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-12",
+      "title": "Chemistry: Q2 Common Assessment due tonight 11:59pm (not submitted as of 2:20pm)"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "English: Q2 Journal + all late/missing/redo work due Sun midnight"
+    },
     {
       "date": "2026-12-11",
       "title": "English: Choice Book Project GRADED 30/30; Q2 Journal due tonight 11:59pm, not submitted yet"
@@ -5380,8 +5388,8 @@
       "title": "English: Q2 Journal",
       "classId": "english-10",
       "due": "2026-12-11T23:59:00",
-      "status": "open",
-      "school_status": "open",
+      "status": "late",
+      "school_status": "not_submitted",
       "student_status": {
         "said": "Already done",
         "source": "Phone call with Orin 2026-12-11 ~4:27pm CT",
@@ -5394,9 +5402,9 @@
       "source": "canvas",
       "submitted_at": null,
       "as_of": "2026-12-11T21:00:00-06:00",
-      "note": "Goodson. Due Fri 12/11 11:59pm. Canvas To Do 12/8 lists it under completed items; submission not confirmed. Goodson: journals graded early next week. | 12/11 2:20pm Canvas LIVE: -/50, not submitted; due tonight 11:59pm.",
+      "note": "Goodson. Due Fri 12/11 11:59pm. Canvas To Do 12/8 lists it under completed items; submission not confirmed. Goodson: journals graded early next week. | 12/11 2:20pm Canvas LIVE: -/50, not submitted; due tonight 11:59pm. | 12/12 2:20pm Canvas LIVE: past due, still unsubmitted -/50, not flagged Missing yet. Goodson: English late/missing work due Sun 12/13 midnight.",
       "followup": {
-        "due_by": "2026-12-11T23:59:00",
+        "due_by": "2026-12-13T23:59:00",
         "email_draft": null,
         "email_sent": false
       },
@@ -5898,7 +5906,7 @@
       "submitted_at": null,
       "graded_at": null,
       "as_of": "2026-12-11T21:00:00-06:00",
-      "note": "Canvas 12/11: test, 10 pts, due Sat 12/12 11:59pm.",
+      "note": "Canvas 12/11: test, 10 pts, due Sat 12/12 11:59pm. | 12/12 2:20pm Canvas LIVE: still unsubmitted; due tonight 11:59pm.",
       "followup": {
         "due_by": "2026-12-12T23:59:00",
         "email_draft": null,
@@ -5998,7 +6006,8 @@
         "email_draft": null,
         "email_sent": false
       },
-      "as_of": "2026-12-11T21:00:00-06:00"
+      "as_of": "2026-12-11T21:00:00-06:00",
+      "note": "12/12 2:20pm PV LIVE: still Missing 0/28."
     },
     {
       "id": "chem-textbook-174-186-1204",
@@ -6023,10 +6032,16 @@
         "email_draft": null,
         "email_sent": false
       },
-      "as_of": "2026-12-11T21:00:00-06:00"
+      "as_of": "2026-12-11T21:00:00-06:00",
+      "note": "12/12 2:20pm Canvas LIVE: still Missing -/1 (PV no score, not flagged)."
     }
   ],
   "notes": [
+    {
+      "id": "after-2026-12-12T14:20:00",
+      "as_of": "2026-12-12T14:20:00-06:00",
+      "text": "Sat 12/12 ~2:20pm CT FULL LIVE (PV vault login 1st try; Canvas session). No grade change: PV Band 99, Soc 88 B+, Web 95, Chem 97.4, S&C 98.40, Eng 93.05, Geo 88; Canvas Eng 92.6, Web 95.22, Chem 97.38. Q2 Journal (12/11) still unsubmitted on Canvas, past due (English late work due Sun 12/13 midnight). Chem Q2 Common Assessment due tonight, unsubmitted. Chem textbook ?s still Missing (Canvas); Soc 7.4&7.5 still Missing 0/28 (PV). All four remain discrepancies vs Bennett's 12/11 call. New: (S2) Video Production I now published on Canvas. No new PV inbox/alerts or school Gmail since 9pm; oeband: no events 12/12-12/31, next Pep Band 1/5; East: only 12/12 athletics. Attendance 12/11 clean."
+    },
     {
       "id": "bedtime-2026-12-11T21:00:00",
       "as_of": "2026-12-11T21:00:00-06:00",
@@ -6917,9 +6932,9 @@
       "letter": "A+",
       "percent": 99,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "No change at 2:10 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-11T21:00:00-06:00"
+      "as_of": "2026-12-12T14:20:00-06:00"
     },
     {
       "classId": "sociology",
@@ -6931,7 +6946,7 @@
       "missing": 1,
       "detail": "7.4&7.5 still Missing; says turned in",
       "source": "ParentVUE",
-      "as_of": "2026-12-11T21:00:00-06:00"
+      "as_of": "2026-12-12T14:20:00-06:00"
     },
     {
       "classId": "web-design",
@@ -6941,9 +6956,9 @@
       "letter": "A",
       "percent": 95,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "No change at 2:10 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-11T21:00:00-06:00"
+      "as_of": "2026-12-12T14:20:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -6953,9 +6968,9 @@
       "letter": "A",
       "percent": 97.4,
       "missing": 1,
-      "detail": "Q2 Assessment due Sat 12/12",
+      "detail": "Q2 Assessment due tonight 11:59pm",
       "source": "ParentVUE",
-      "as_of": "2026-12-11T21:00:00-06:00"
+      "as_of": "2026-12-12T14:20:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -6965,9 +6980,9 @@
       "letter": "A+",
       "percent": 98.4,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "No change at 2:10 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-11T21:00:00-06:00"
+      "as_of": "2026-12-12T14:20:00-06:00"
     },
     {
       "classId": "english-10",
@@ -6977,9 +6992,9 @@
       "letter": "A",
       "percent": 93.05,
       "missing": 0,
-      "detail": "Q2 Journal not in yet (due 11:59pm)",
+      "detail": "Q2 Journal still not submitted",
       "source": "ParentVUE",
-      "as_of": "2026-12-11T21:00:00-06:00"
+      "as_of": "2026-12-12T14:20:00-06:00"
     },
     {
       "classId": "geometry",
@@ -6989,9 +7004,9 @@
       "letter": "B+",
       "percent": 88,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "No change at 2:10 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-11T21:00:00-06:00"
+      "as_of": "2026-12-12T14:20:00-06:00"
     }
   ],
   "grade_history": [
