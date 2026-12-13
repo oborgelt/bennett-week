@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-12T14:20:00-06:00",
+  "as_of": "2026-12-12T20:55:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -6038,6 +6038,11 @@
   ],
   "notes": [
     {
+      "id": "bedtime-2026-12-12T20:55:00",
+      "as_of": "2026-12-12T20:55:00-06:00",
+      "text": "Sat 12/12 ~8:55pm CT NARROW LIVE (PV vault secure-fill 1st try; Canvas session). No grade change: PV Band 99, Soc 88 B+, Web 95, Chem 97.4, S&C 98.40, Eng 93.05, Geo 88; Canvas Eng 92.6, Web 95.22, Chem 97.38. Chem Q2 Common Assessment still not submitted (-/10, due 11:59pm tonight). Q2 Journal still no submission (-/50). Chem textbook ?s still Missing (Canvas); Soc 7.4&7.5 still Missing 0/28 (PV). All four remain discrepancies vs Bennett's 12/11 call. No new PV inbox since 12/11; PV Alerts not readable. No new school Gmail after 2:20 (only a Jostens photo-order promo). No new course."
+    },
+    {
       "id": "after-2026-12-12T14:20:00",
       "as_of": "2026-12-12T14:20:00-06:00",
       "text": "Sat 12/12 ~2:20pm CT FULL LIVE (PV vault login 1st try; Canvas session). No grade change: PV Band 99, Soc 88 B+, Web 95, Chem 97.4, S&C 98.40, Eng 93.05, Geo 88; Canvas Eng 92.6, Web 95.22, Chem 97.38. Q2 Journal (12/11) still unsubmitted on Canvas, past due (English late work due Sun 12/13 midnight). Chem Q2 Common Assessment due tonight, unsubmitted. Chem textbook ?s still Missing (Canvas); Soc 7.4&7.5 still Missing 0/28 (PV). All four remain discrepancies vs Bennett's 12/11 call. New: (S2) Video Production I now published on Canvas. No new PV inbox/alerts or school Gmail since 9pm; oeband: no events 12/12-12/31, next Pep Band 1/5; East: only 12/12 athletics. Attendance 12/11 clean."
@@ -6932,9 +6937,9 @@
       "letter": "A+",
       "percent": 99,
       "missing": 0,
-      "detail": "No change at 2:10 check",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-12T14:20:00-06:00"
+      "as_of": "2026-12-12T20:55:00-06:00"
     },
     {
       "classId": "sociology",
@@ -6946,7 +6951,7 @@
       "missing": 1,
       "detail": "7.4&7.5 still Missing; says turned in",
       "source": "ParentVUE",
-      "as_of": "2026-12-12T14:20:00-06:00"
+      "as_of": "2026-12-12T20:55:00-06:00"
     },
     {
       "classId": "web-design",
@@ -6956,9 +6961,9 @@
       "letter": "A",
       "percent": 95,
       "missing": 0,
-      "detail": "No change at 2:10 check",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-12T14:20:00-06:00"
+      "as_of": "2026-12-12T20:55:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -6968,9 +6973,9 @@
       "letter": "A",
       "percent": 97.4,
       "missing": 1,
-      "detail": "Q2 Assessment due tonight 11:59pm",
+      "detail": "Q2 Assessment unsubmitted, due 11:59pm",
       "source": "ParentVUE",
-      "as_of": "2026-12-12T14:20:00-06:00"
+      "as_of": "2026-12-12T20:55:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -6980,9 +6985,9 @@
       "letter": "A+",
       "percent": 98.4,
       "missing": 0,
-      "detail": "No change at 2:10 check",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-12T14:20:00-06:00"
+      "as_of": "2026-12-12T20:55:00-06:00"
     },
     {
       "classId": "english-10",
@@ -6994,7 +6999,7 @@
       "missing": 0,
       "detail": "Q2 Journal still not submitted",
       "source": "ParentVUE",
-      "as_of": "2026-12-12T14:20:00-06:00"
+      "as_of": "2026-12-12T20:55:00-06:00"
     },
     {
       "classId": "geometry",
@@ -7004,9 +7009,9 @@
       "letter": "B+",
       "percent": 88,
       "missing": 0,
-      "detail": "No change at 2:10 check",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-12T14:20:00-06:00"
+      "as_of": "2026-12-12T20:55:00-06:00"
     }
   ],
   "grade_history": [
