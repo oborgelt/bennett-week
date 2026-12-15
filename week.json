@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-14T21:00:00-06:00",
+  "as_of": "2026-12-15T14:30:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -2829,6 +2829,46 @@
       "kind": "band",
       "source": "oeband.com calendar 12/13",
       "as_of": "2026-12-13T14:30:00-06:00"
+    },
+    {
+      "id": "eng-tardy-1214",
+      "date": "2026-12-14",
+      "title": "Attendance: unexcused tardy English 10 (1:05pm) on ParentVUE",
+      "kind": "note",
+      "source": "ParentVUE 12/15 2:10pm",
+      "as_of": "2026-12-15T14:30:00-06:00"
+    },
+    {
+      "id": "chem-textbook-missing-1215",
+      "date": "2026-12-15",
+      "title": "Chemistry: Canvas marks Textbook pgs 174-186 ?'s missing (0/1); ParentVUE shows 0 missing",
+      "kind": "note",
+      "source": "Canvas 12/15 2:10pm",
+      "as_of": "2026-12-15T14:30:00-06:00"
+    },
+    {
+      "id": "finals-wed-1215",
+      "date": "2026-12-16",
+      "title": "Finals Wed: periods 2/4/6. Sociology Ch 7 study guide on calendar",
+      "kind": "note",
+      "source": "ParentVUE/OE 12/15",
+      "as_of": "2026-12-15T14:30:00-06:00"
+    },
+    {
+      "id": "q2-end-1218",
+      "date": "2026-12-18",
+      "title": "Q2 ends; early dismissal 10:55am. Web Design FINAL 9:20am; English Final due 11:59pm on Canvas",
+      "kind": "note",
+      "source": "Canvas/OE 12/15",
+      "as_of": "2026-12-15T14:30:00-06:00"
+    },
+    {
+      "id": "band-1215",
+      "date": "2026-12-15",
+      "title": "Band: oeband.com announcements blank, calendar embed not loading; nothing new",
+      "kind": "note",
+      "source": "oeband.com 12/15",
+      "as_of": "2026-12-15T14:30:00-06:00"
     }
   ],
   "work": [
@@ -6976,9 +7016,9 @@
       "letter": "A+",
       "percent": 99,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "No change at 2:10 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-14T21:00:00-06:00"
+      "as_of": "2026-12-15T14:30:00-06:00"
     },
     {
       "classId": "sociology",
@@ -6988,9 +7028,9 @@
       "letter": "A-",
       "percent": 91,
       "missing": 0,
-      "detail": "7.4&7.5 now scored 28/28",
+      "detail": "No change at 2:10 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-14T21:00:00-06:00"
+      "as_of": "2026-12-15T14:30:00-06:00"
     },
     {
       "classId": "web-design",
@@ -7000,9 +7040,9 @@
       "letter": "A",
       "percent": 95,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "Canvas 95.22; PV 95",
       "source": "ParentVUE",
-      "as_of": "2026-12-14T21:00:00-06:00"
+      "as_of": "2026-12-15T14:30:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -7012,9 +7052,9 @@
       "letter": "A",
       "percent": 94.9,
       "missing": 0,
-      "detail": "Q2 Common Assessment 7/10",
+      "detail": "Q2 CA 7/10; Canvas 94.91",
       "source": "ParentVUE",
-      "as_of": "2026-12-14T21:00:00-06:00"
+      "as_of": "2026-12-15T14:30:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -7024,9 +7064,9 @@
       "letter": "A+",
       "percent": 98.4,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "No change at 2:10 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-14T21:00:00-06:00"
+      "as_of": "2026-12-15T14:30:00-06:00"
     },
     {
       "classId": "english-10",
@@ -7036,9 +7076,9 @@
       "letter": "A",
       "percent": 93.45,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "Canvas 92.6; Journal ungraded",
       "source": "ParentVUE",
-      "as_of": "2026-12-14T21:00:00-06:00"
+      "as_of": "2026-12-15T14:30:00-06:00"
     },
     {
       "classId": "geometry",
@@ -7048,9 +7088,9 @@
       "letter": "B+",
       "percent": 88,
       "missing": 0,
-      "detail": "No change at 9pm check",
+      "detail": "No change at 2:10 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-14T21:00:00-06:00"
+      "as_of": "2026-12-15T14:30:00-06:00"
     }
   ],
   "grade_history": [
