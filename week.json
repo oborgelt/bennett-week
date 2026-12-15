@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-14T14:30:00-06:00",
+  "as_of": "2026-12-14T21:00:00-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -220,7 +220,7 @@
     },
     {
       "date": "2026-12-10",
-      "title": "Sociology: \"7.4 & 7.5 Readings\" (due 12/7) now MISSING 0/28 on ParentVUE; grade 91 to 88 B+"
+      "title": "Sociology: \"7.4 & 7.5 Readings\" now scored 28/28 on ParentVUE (was Missing); grade 88 to 91 A-"
     },
     {
       "date": "2026-12-10",
@@ -6960,6 +6960,11 @@
       "id": "after-2026-12-14T14:30:00",
       "as_of": "2026-12-14T14:30:00-06:00",
       "text": "Mon 12/14 ~2:30pm CT PARTIAL: Canvas live only (Web 95.22, Chem 94.91, Eng 92.6, no change). ParentVUE session expired, not read; PV grade rows left as last live 12/13. Due tonight: English 10 The Lottery Analysis 11:59pm. Due Tue 10:05am: Web Design 5.1, 5.2 (normal in-class). Eng Final Exam due Fri 12/18. No new Gmail. oeband calendar did not load."
+    },
+    {
+      "id": "bedtime-2026-12-14T21:00:00",
+      "as_of": "2026-12-14T21:00:00-06:00",
+      "text": "Mon 12/14 ~9pm CT NARROW LIVE: ParentVUE (Chrome autofill) and Canvas (session) both read. PV: Band 99, Soc 88 to 91 A- (7.4&7.5 Readings now 28/28, no longer missing), Web 95, Chem 97.4 to 94.9 A (Q2 Common Assessment graded 7/10), S&C 98.4, Eng 93.45, Geo 88; 0 missing on PV. Canvas: Chem 94.91, Web 95.22, Eng 92.6; Chem textbook ?s still Missing (-/1, Canvas only); Q2 Journal (-/50) no grade yet. Due tonight 11:59pm: English The Lottery Analysis (not read as submitted). Due Tue 10:05am: Web 5.1/5.2. English Final Fri 12/18. New PV inbox since 2:10: Goodson ELA 10 Updates 2:30pm (not opened). Gmail: no new school mail since 2:10. No Canvas activity since 12/12 8:51pm. Bennett said-done items from 12/11 call: Soc readings now resolved; chem Q2 assessment graded; textbook ?s and Q2 Journal still unconfirmed on school side."
     }
   ],
   "grades": [
@@ -6971,21 +6976,21 @@
       "letter": "A+",
       "percent": 99,
       "missing": 0,
-      "detail": "No change at 2:10 check",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-13T14:30:00-06:00"
+      "as_of": "2026-12-14T21:00:00-06:00"
     },
     {
       "classId": "sociology",
       "class": "Sociology",
       "period": "P2",
       "teacher": "Todd Keach",
-      "letter": "B+",
-      "percent": 88,
-      "missing": 1,
-      "detail": "7.4&7.5 still Missing 0/28",
+      "letter": "A-",
+      "percent": 91,
+      "missing": 0,
+      "detail": "7.4&7.5 now scored 28/28",
       "source": "ParentVUE",
-      "as_of": "2026-12-13T14:30:00-06:00"
+      "as_of": "2026-12-14T21:00:00-06:00"
     },
     {
       "classId": "web-design",
@@ -6993,11 +6998,11 @@
       "period": "P3",
       "teacher": "Derek Linn",
       "letter": "A",
-      "percent": 95.22,
+      "percent": 95,
       "missing": 0,
-      "detail": "No change at 2:10 check",
-      "source": "Canvas",
-      "as_of": "2026-12-14T14:30:00-06:00"
+      "detail": "No change at 9pm check",
+      "source": "ParentVUE",
+      "as_of": "2026-12-14T21:00:00-06:00"
     },
     {
       "classId": "chemistry",
@@ -7005,11 +7010,11 @@
       "period": "P4",
       "teacher": "Justin Pfeiff",
       "letter": "A",
-      "percent": 94.91,
+      "percent": 94.9,
       "missing": 0,
-      "detail": "No change at 2:10 check",
-      "source": "Canvas",
-      "as_of": "2026-12-14T14:30:00-06:00"
+      "detail": "Q2 Common Assessment 7/10",
+      "source": "ParentVUE",
+      "as_of": "2026-12-14T21:00:00-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -7019,9 +7024,9 @@
       "letter": "A+",
       "percent": 98.4,
       "missing": 0,
-      "detail": "No change at 2:10 check",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-13T14:30:00-06:00"
+      "as_of": "2026-12-14T21:00:00-06:00"
     },
     {
       "classId": "english-10",
@@ -7029,11 +7034,11 @@
       "period": "P6",
       "teacher": "Amanda Goodson / Carl",
       "letter": "A",
-      "percent": 92.6,
+      "percent": 93.45,
       "missing": 0,
-      "detail": "No change at 2:10 check",
-      "source": "Canvas",
-      "as_of": "2026-12-14T14:30:00-06:00"
+      "detail": "No change at 9pm check",
+      "source": "ParentVUE",
+      "as_of": "2026-12-14T21:00:00-06:00"
     },
     {
       "classId": "geometry",
@@ -7043,9 +7048,9 @@
       "letter": "B+",
       "percent": 88,
       "missing": 0,
-      "detail": "No change at 2:10 check",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-13T14:30:00-06:00"
+      "as_of": "2026-12-14T21:00:00-06:00"
     }
   ],
   "grade_history": [
