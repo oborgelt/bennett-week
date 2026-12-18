@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-17T20:51:28-06:00",
+  "as_of": "2026-12-18T14:22:46-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -2877,6 +2877,31 @@
       "kind": "event",
       "source": "ParentVUE calendar / east.olatheschools.org 12/17",
       "as_of": "2026-12-17T14:15:00-06:00"
+    },
+    {
+      "id": "band-pep-0105",
+      "date": "2027-01-05",
+      "title": "Band: Pep Band 5:30-9:30pm",
+      "kind": "band",
+      "classId": "band",
+      "source": "oeband.com calendar 12/18",
+      "as_of": "2026-12-18T14:22:46-06:00"
+    },
+    {
+      "id": "prof-days-0104",
+      "date": "2027-01-04",
+      "title": "No School: Professional Days 1/4-1/5; school resumes Wed 1/6",
+      "kind": "no-school",
+      "source": "District calendar 12/18",
+      "as_of": "2026-12-18T14:22:46-06:00"
+    },
+    {
+      "id": "s2-video-production-1218",
+      "date": "2026-12-18",
+      "title": "Canvas: S2 course \"Video Production I\" (Harrington) now published for Spring 2027",
+      "kind": "note",
+      "source": "Canvas All Courses 12/18",
+      "as_of": "2026-12-18T14:22:46-06:00"
     }
   ],
   "work": [
@@ -6037,18 +6062,18 @@
       "title": "Geometry: Fall Final Exam + Final Exam Review",
       "classId": "geometry",
       "due": "2026-12-18T23:59:00",
-      "status": "open",
-      "school_status": "open",
+      "status": "graded",
+      "school_status": "graded",
       "student_status": null,
-      "score": null,
-      "points": null,
+      "score": "82/100",
+      "points": 100,
       "late": false,
       "discrepancy": false,
       "source": "canvas",
       "submitted_at": null,
       "graded_at": null,
-      "as_of": "2026-12-11T14:20:00-06:00",
-      "note": "ParentVUE 12/11: both dated 12/18, not scored.",
+      "as_of": "2026-12-18T14:22:46-06:00",
+      "note": "ParentVUE 12/11: both dated 12/18, not scored. | 12/18 2:10pm LIVE ParentVUE: Fall Final Exam 82/100, Final Exam Review 50/50; Geometry 88 to 90 A-.",
       "followup": {
         "due_by": null,
         "email_draft": null,
@@ -6106,6 +6131,74 @@
       },
       "as_of": "2026-12-17T20:51:28-06:00",
       "note": "12/12 2:20pm Canvas LIVE: still Missing -/1 (PV no score, not flagged). | After-school Sun 12/13: Canvas still Missing -/1 (PV shows Chem 0 missing). | 12/17 9pm LIVE: Canvas still Missing -/1. ParentVUE 0 missing. Same as 2:15pm, not new."
+    },
+    {
+      "id": "web-final-1218",
+      "title": "Web Design I: FINAL",
+      "classId": "web-design",
+      "due": "2026-12-18T09:20:00",
+      "status": "graded",
+      "school_status": "graded",
+      "score": "25/40",
+      "points": 40,
+      "late": false,
+      "submitted_at": null,
+      "graded_at": "2026-12-18T08:13:00",
+      "source": "canvas",
+      "student_status": null,
+      "discrepancy": false,
+      "followup": {
+        "due_by": null,
+        "email_draft": null,
+        "email_sent": false
+      },
+      "as_of": "2026-12-18T14:22:46-06:00",
+      "note": "Canvas email 12/18 9:14am CT: FINAL graded 8:13am. Canvas + ParentVUE 12/18 2:10pm live: 25/40 (62.5%), no online submission (in class), no Missing/Late flag, no comment. Web Design 96 to 94 A on ParentVUE; Canvas 94.5."
+    },
+    {
+      "id": "chem-final-1218",
+      "title": "Chemistry: Final",
+      "classId": "chemistry",
+      "due": "2026-12-18T23:59:00",
+      "status": "open",
+      "school_status": "open",
+      "score": null,
+      "points": 100,
+      "late": false,
+      "submitted_at": null,
+      "graded_at": null,
+      "source": "canvas",
+      "student_status": null,
+      "discrepancy": false,
+      "followup": {
+        "due_by": null,
+        "email_draft": null,
+        "email_sent": false
+      },
+      "as_of": "2026-12-18T14:22:46-06:00",
+      "note": "Canvas 12/18 2:10pm live: Final created 12/18 9:37am, 100 pts, due 12/18 11:59pm, not yet graded. P4 Chemistry final was scheduled Wed 12/16 finals; likely the in-class final awaiting a grade, not evening homework."
+    },
+    {
+      "id": "band-final-items-1218",
+      "title": "Band: final grades posted (Daily Skills 70/80, Audition 56/50, Winter Concert 50/50)",
+      "classId": "band",
+      "due": "2026-12-18T23:59:00",
+      "status": "graded",
+      "school_status": "graded",
+      "score": null,
+      "points": null,
+      "late": false,
+      "submitted_at": null,
+      "source": "parentvue",
+      "student_status": null,
+      "discrepancy": false,
+      "followup": {
+        "due_by": null,
+        "email_draft": null,
+        "email_sent": false
+      },
+      "as_of": "2026-12-18T14:22:46-06:00",
+      "note": "ParentVUE 12/18 live: Band updated 12/18, 99 to 98.3 A+."
     }
   ],
   "notes": [
@@ -7023,6 +7116,11 @@
       "id": "bedtime-2026-12-17T20:51:28",
       "as_of": "2026-12-17T20:51:28-06:00",
       "text": "Thu 12/17 ~9pm CT NARROW LIVE (PV Chrome autofill; Canvas session). No change vs 2:15pm. PV: Band 99 A+, Soc 90 A-, Web 96 A, Chem 94.9 A, S&C 98.59 A+, Eng 93.70 A, Geo 88 B+, 0 missing. Canvas: Chem 95.07, Web 95.96, Eng 92.96. Chem textbook pgs 174-186 still Missing on Canvas only (known). Eng Final 35/40; Q2 Journal 50/50; Lottery 10/10. Due 12/18: Web Design FINAL, Geometry final. PV inbox: Pennies for Shoes items already seen at 2:15; no new school message. Gmail: no new school or Canvas mail since 2:15 (Jostens photo promo only). No new Bennett said-done statement. Stale 12/13 discrepancy rows for Q2 Journal, Chem Q2 Assessment, and Soc 7.4&7.5 updated to graded."
+    },
+    {
+      "id": "after-2026-12-18T14:22:46",
+      "as_of": "2026-12-18T14:22:46-06:00",
+      "text": "Fri 12/18 2:10pm CT FULL LIVE (half day, Q2 ends, dismissal 10:55am). ParentVUE (Chrome autofill, first try) + Canvas (session). PV: Band 99 to 98.3 A+ (updated 12/18), Soc 90 A-, Web 96 to 94 A (FINAL 25/40), Chem 94.9 A, S&C 98.59 A+, Eng 93.7 to 92.96 A- (Final 35/40), Geo 88 to 90 A- (Final 82/100, Review 50/50); 0 missing. Canvas: Chem 95.07, Web 94.5, Eng 92.96; Chem Final created 9:37am, due 12/18 11:59pm, not graded; Chem textbook pgs 174-186 still Missing on Canvas only (known). Canvas S2 Video Production I (Harrington) newly published. Attendance: no new entries. PV inbox: Pennies for Shoes update (Francis) already seen 12/17; Alerts nothing new. Gmail: Canvas Web Design FINAL graded email 9:14am; Mandi asked OE Attendance 10:09am to excuse Bennett after his final, attendance replied 10:11am a pass would be issued (Orin cc). Photo promos only otherwise. oeband.com: announcements blank; Pep Band 1/5 and 1/8 5:30-9:30pm; no fees/forms changes. English agenda 12/18: FINALS 3/7. District calendar: Winter Break 12/21-1/1, Professional Days 1/4-1/5, back 1/6. Parenting: Bennett with Dad from 10:55am Fri 12/18 through Thu 12/24 9pm. No Bennett said-done statement; no discrepancy."
     }
   ],
   "grades": [
@@ -7032,11 +7130,11 @@
       "period": "P1",
       "teacher": "Rebecca Fillingham",
       "letter": "A+",
-      "percent": 99,
+      "percent": 98.3,
       "missing": 0,
-      "detail": "No change; last update 11/9",
+      "detail": "Now 98.3 (was 99); updated 12/18",
       "source": "ParentVUE",
-      "as_of": "2026-12-17T20:51:28-06:00"
+      "as_of": "2026-12-18T14:22:46-06:00"
     },
     {
       "classId": "sociology",
@@ -7046,9 +7144,9 @@
       "letter": "A-",
       "percent": 90,
       "missing": 0,
-      "detail": "Study Guide, Final graded 12/16",
+      "detail": "No change at 2:10 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-17T20:51:28-06:00"
+      "as_of": "2026-12-18T14:22:46-06:00"
     },
     {
       "classId": "web-design",
@@ -7056,11 +7154,11 @@
       "period": "P3",
       "teacher": "Derek Linn",
       "letter": "A",
-      "percent": 96,
+      "percent": 94,
       "missing": 0,
-      "detail": "5.1, 5.2 graded; Canvas 95.96",
+      "detail": "FINAL 25/40; Canvas 94.5",
       "source": "ParentVUE",
-      "as_of": "2026-12-17T20:51:28-06:00"
+      "as_of": "2026-12-18T14:22:46-06:00"
     },
     {
       "classId": "chemistry",
@@ -7070,9 +7168,9 @@
       "letter": "A",
       "percent": 94.9,
       "missing": 0,
-      "detail": "Canvas 95.07; 12/4 textbook flagged",
+      "detail": "Canvas 95.07; Final not graded",
       "source": "ParentVUE",
-      "as_of": "2026-12-17T20:51:28-06:00"
+      "as_of": "2026-12-18T14:22:46-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -7082,33 +7180,33 @@
       "letter": "A+",
       "percent": 98.59,
       "missing": 0,
-      "detail": "Max lifts graded 12/15",
+      "detail": "No change at 2:10 check",
       "source": "ParentVUE",
-      "as_of": "2026-12-17T20:51:28-06:00"
+      "as_of": "2026-12-18T14:22:46-06:00"
     },
     {
       "classId": "english-10",
       "class": "English 10",
       "period": "P6",
       "teacher": "Amanda Goodson / Carl",
-      "letter": "A",
-      "percent": 93.7,
+      "letter": "A-",
+      "percent": 92.96,
       "missing": 0,
-      "detail": "Final 35/40; Canvas 92.96",
+      "detail": "Final 35/40; 93.7 to 92.96",
       "source": "ParentVUE",
-      "as_of": "2026-12-17T20:51:28-06:00"
+      "as_of": "2026-12-18T14:22:46-06:00"
     },
     {
       "classId": "geometry",
       "class": "Geometry",
       "period": "P7",
       "teacher": "K Foster",
-      "letter": "B+",
-      "percent": 88,
+      "letter": "A-",
+      "percent": 90,
       "missing": 0,
-      "detail": "Final tomorrow; no change",
+      "detail": "Final 82/100, review 50/50",
       "source": "ParentVUE",
-      "as_of": "2026-12-17T20:51:28-06:00"
+      "as_of": "2026-12-18T14:22:46-06:00"
     }
   ],
   "grade_history": [
@@ -8465,6 +8563,38 @@
       "from": 93.45,
       "to": 93.7,
       "why": "12/17 2:15pm live read"
+    },
+    {
+      "as_of": "2026-12-18T14:22:46-06:00",
+      "classId": "band",
+      "source": "ParentVUE",
+      "from": 99,
+      "to": 98.3,
+      "why": "12/18 2:10pm live read"
+    },
+    {
+      "as_of": "2026-12-18T14:22:46-06:00",
+      "classId": "web-design",
+      "source": "ParentVUE",
+      "from": 96,
+      "to": 94,
+      "why": "12/18 2:10pm live read"
+    },
+    {
+      "as_of": "2026-12-18T14:22:46-06:00",
+      "classId": "english-10",
+      "source": "ParentVUE",
+      "from": 93.7,
+      "to": 92.96,
+      "why": "12/18 2:10pm live read"
+    },
+    {
+      "as_of": "2026-12-18T14:22:46-06:00",
+      "classId": "geometry",
+      "source": "ParentVUE",
+      "from": 88,
+      "to": 90,
+      "why": "12/18 2:10pm live read"
     }
   ]
 }
