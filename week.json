@@ -1,6 +1,6 @@
 {
   "timezone": "America/Chicago",
-  "as_of": "2026-12-18T14:22:46-06:00",
+  "as_of": "2026-12-18T20:56:52-06:00",
   "parenting": [
     {
       "who": "Mom",
@@ -2902,6 +2902,14 @@
       "kind": "note",
       "source": "Canvas All Courses 12/18",
       "as_of": "2026-12-18T14:22:46-06:00"
+    },
+    {
+      "id": "pennies-online-1220",
+      "date": "2026-12-20",
+      "title": "Pennies for Shoes: online donations accepted through end of Sunday 12/20 (optional; Francis PV inbox Fri 2:49pm)",
+      "kind": "info",
+      "source": "ParentVUE inbox Francis 12/18 2:49pm",
+      "as_of": "2026-12-18T20:56:52-06:00"
     }
   ],
   "work": [
@@ -7121,6 +7129,11 @@
       "id": "after-2026-12-18T14:22:46",
       "as_of": "2026-12-18T14:22:46-06:00",
       "text": "Fri 12/18 2:10pm CT FULL LIVE (half day, Q2 ends, dismissal 10:55am). ParentVUE (Chrome autofill, first try) + Canvas (session). PV: Band 99 to 98.3 A+ (updated 12/18), Soc 90 A-, Web 96 to 94 A (FINAL 25/40), Chem 94.9 A, S&C 98.59 A+, Eng 93.7 to 92.96 A- (Final 35/40), Geo 88 to 90 A- (Final 82/100, Review 50/50); 0 missing. Canvas: Chem 95.07, Web 94.5, Eng 92.96; Chem Final created 9:37am, due 12/18 11:59pm, not graded; Chem textbook pgs 174-186 still Missing on Canvas only (known). Canvas S2 Video Production I (Harrington) newly published. Attendance: no new entries. PV inbox: Pennies for Shoes update (Francis) already seen 12/17; Alerts nothing new. Gmail: Canvas Web Design FINAL graded email 9:14am; Mandi asked OE Attendance 10:09am to excuse Bennett after his final, attendance replied 10:11am a pass would be issued (Orin cc). Photo promos only otherwise. oeband.com: announcements blank; Pep Band 1/5 and 1/8 5:30-9:30pm; no fees/forms changes. English agenda 12/18: FINALS 3/7. District calendar: Winter Break 12/21-1/1, Professional Days 1/4-1/5, back 1/6. Parenting: Bennett with Dad from 10:55am Fri 12/18 through Thu 12/24 9pm. No Bennett said-done statement; no discrepancy."
+    },
+    {
+      "id": "bedtime-2026-12-18T21:00:00",
+      "as_of": "2026-12-18T20:56:52-06:00",
+      "text": "Fri 12/18 ~9pm CT NARROW LIVE (PV Chrome autofill, first try; Canvas session). Grades unchanged vs 2:10pm: PV Band 98.3 A+, Soc 90 A-, Web 94 A, Chem 94.9 A, S&C 98.59 A+, Eng 92.96 A-, Geo 90 A-; 0 missing. Canvas Chem 95.07, Web 94.5, Eng 92.96. Chem Final (due 12/18 11:59pm) still not graded. Chem textbook pgs 174-186 still Missing on Canvas only (known since 12/11; Bennett said already in). No new courses. NEW ParentVUE inbox: Breanna Francis Fri 2:49pm, Pennies for Shoes update — fundraiser at 70% of goal, another $1 from each student would reach it; online donations through end of Sunday 12/20; optional. Alerts nothing new. Gmail after 2:10: OPS Insider December newsletter only (district newsletter, no Bennett item); no new Canvas mail. Plaud today is work meetings only. No new Bennett said-done statement; no new discrepancy."
     }
   ],
   "grades": [
@@ -7132,9 +7145,9 @@
       "letter": "A+",
       "percent": 98.3,
       "missing": 0,
-      "detail": "Now 98.3 (was 99); updated 12/18",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-18T14:22:46-06:00"
+      "as_of": "2026-12-18T20:56:52-06:00"
     },
     {
       "classId": "sociology",
@@ -7144,9 +7157,9 @@
       "letter": "A-",
       "percent": 90,
       "missing": 0,
-      "detail": "No change at 2:10 check",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-18T14:22:46-06:00"
+      "as_of": "2026-12-18T20:56:52-06:00"
     },
     {
       "classId": "web-design",
@@ -7156,9 +7169,9 @@
       "letter": "A",
       "percent": 94,
       "missing": 0,
-      "detail": "FINAL 25/40; Canvas 94.5",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-18T14:22:46-06:00"
+      "as_of": "2026-12-18T20:56:52-06:00"
     },
     {
       "classId": "chemistry",
@@ -7168,9 +7181,9 @@
       "letter": "A",
       "percent": 94.9,
       "missing": 0,
-      "detail": "Canvas 95.07; Final not graded",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-18T14:22:46-06:00"
+      "as_of": "2026-12-18T20:56:52-06:00"
     },
     {
       "classId": "strength-conditioning",
@@ -7180,9 +7193,9 @@
       "letter": "A+",
       "percent": 98.59,
       "missing": 0,
-      "detail": "No change at 2:10 check",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-18T14:22:46-06:00"
+      "as_of": "2026-12-18T20:56:52-06:00"
     },
     {
       "classId": "english-10",
@@ -7192,9 +7205,9 @@
       "letter": "A-",
       "percent": 92.96,
       "missing": 0,
-      "detail": "Final 35/40; 93.7 to 92.96",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-18T14:22:46-06:00"
+      "as_of": "2026-12-18T20:56:52-06:00"
     },
     {
       "classId": "geometry",
@@ -7204,9 +7217,9 @@
       "letter": "A-",
       "percent": 90,
       "missing": 0,
-      "detail": "Final 82/100, review 50/50",
+      "detail": "No change at 9pm check",
       "source": "ParentVUE",
-      "as_of": "2026-12-18T14:22:46-06:00"
+      "as_of": "2026-12-18T20:56:52-06:00"
     }
   ],
   "grade_history": [
