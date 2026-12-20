@@ -1,6 +1,6 @@
 {
  "timezone": "America/Chicago",
- "as_of": "2026-12-19T20:54:27-06:00",
+ "as_of": "2026-12-20T14:25:04-06:00",
  "parenting": [
   {
    "who": "Mom",
@@ -154,6 +154,14 @@
   }
  ],
  "events": [
+  {
+   "id": "band-jan-calendar-1220",
+   "date": "2026-12-20",
+   "title": "Band: Jan oeband calendar showed no 1/5 or 1/8 Pep Band today; earlier listings kept",
+   "kind": "note",
+   "source": "oeband.com calendar 12/20",
+   "as_of": "2026-12-20T14:25:04-06:00"
+  },
   {
    "id": "chem-q2-graded-1213",
    "date": "2026-12-13",
@@ -6211,6 +6219,11 @@
  ],
  "notes": [
   {
+   "id": "after-2026-12-20T14:25:00",
+   "as_of": "2026-12-20T14:25:04-06:00",
+   "text": "Sun 12/20 ~2:25pm CT FULL LIVE weekend (PV Chrome autofill, first try; Canvas session). No change vs Sat 9pm. PV QT2: Band 98.3 A+, Soc 90 A-, Web 94 A, Chem 94.9 A, S&C 98.59 A+, Eng 92.96 A-, Geo 90 A-; 0 missing. Canvas: Chem 95.07, Web 94.5, Eng 92.96. Chem Final still Missing on Canvas, blank /100; PV does not list it. Chem textbook pgs 174-186 still Missing on Canvas only (known discrepancy). No new courses. Nothing due through 1/6. PV inbox newest still Pennies for Shoes (Francis, page date Dec 11 2:49pm); Alerts nothing new. Attendance nothing after 12/18. Gmail since Sat 9pm: no new school or Canvas mail (Jostens/Lifetouch photo promos and Lightspeed weekly report only). oeband.com: announcements blank; payments unchanged. January calendar view showed no events on 1/5 or 1/8, where earlier checks listed Pep Band 5:30-9:30pm; existing pep band entries kept, not treated as a confirmed cancellation. English agenda file unchanged (ends 12/18). District/East: winter break 12/21-1/1, professional days 1/4-1/5, back 1/6. PV calendar S2 from 1/6: Wind Ensemble P1, S&C I P3 (Porter), Geometry P5, Graphic Design I P7. Parenting: Bennett with Dad through Thu 12/24 9pm. No new Plaud since 12/18 work meetings; no new Bennett said-done statement."
+  },
+  {
    "id": "after-2026-12-13T14:30:00",
    "as_of": "2026-12-13T14:30:00-06:00",
    "text": "Sun 12/13 ~2:30pm CT FULL LIVE (PV vault login 1st try; Canvas session). No grade change: PV Band 99, Soc 88 B+, Web 95, Chem 97.4, S&C 98.40, Eng 93.05, Geo 88; Canvas Eng 92.6, Web 95.22, Chem 97.38. Chem Q2 Common Assessment now PAST DUE, no submission (-/10). Q2 Journal still no submission (-/50); English late-work cutoff tonight midnight. Chem textbook ?s still Missing (Canvas); Soc 7.4&7.5 still Missing 0/28 (PV). All four remain discrepancies vs Bennett's 12/11 call. Due: Lottery Analysis Mon 12/14 11:59pm; Web 5.1+5.2 Tue 10:05am; English Final 12/18. Finals 12/16-12/18 (12/18 half day), winter break 12/21-1/1. New: Chem Practice Final key in Modules (Sat 8:51pm). oeband: no events to 1/4; Pep Band 1/5 and 1/8. No new PV inbox/alerts; attendance clean; Gmail only photo promos."
@@ -7155,9 +7168,9 @@
    "letter": "A+",
    "percent": 98.3,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10 check",
    "source": "ParentVUE",
-   "as_of": "2026-12-19T20:54:27-06:00"
+   "as_of": "2026-12-20T14:25:04-06:00"
   },
   {
    "classId": "sociology",
@@ -7167,9 +7180,9 @@
    "letter": "A-",
    "percent": 90,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10 check",
    "source": "ParentVUE",
-   "as_of": "2026-12-19T20:54:27-06:00"
+   "as_of": "2026-12-20T14:25:04-06:00"
   },
   {
    "classId": "web-design",
@@ -7179,9 +7192,9 @@
    "letter": "A",
    "percent": 94,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10 check",
    "source": "ParentVUE",
-   "as_of": "2026-12-19T20:54:27-06:00"
+   "as_of": "2026-12-20T14:25:04-06:00"
   },
   {
    "classId": "chemistry",
@@ -7191,9 +7204,9 @@
    "letter": "A",
    "percent": 94.9,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10 check",
    "source": "ParentVUE",
-   "as_of": "2026-12-19T20:54:27-06:00"
+   "as_of": "2026-12-20T14:25:04-06:00"
   },
   {
    "classId": "strength-conditioning",
@@ -7203,9 +7216,9 @@
    "letter": "A+",
    "percent": 98.59,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10 check",
    "source": "ParentVUE",
-   "as_of": "2026-12-19T20:54:27-06:00"
+   "as_of": "2026-12-20T14:25:04-06:00"
   },
   {
    "classId": "english-10",
@@ -7215,9 +7228,9 @@
    "letter": "A-",
    "percent": 92.96,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10 check",
    "source": "ParentVUE",
-   "as_of": "2026-12-19T20:54:27-06:00"
+   "as_of": "2026-12-20T14:25:04-06:00"
   },
   {
    "classId": "geometry",
@@ -7227,9 +7240,9 @@
    "letter": "A-",
    "percent": 90,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10 check",
    "source": "ParentVUE",
-   "as_of": "2026-12-19T20:54:27-06:00"
+   "as_of": "2026-12-20T14:25:04-06:00"
   }
  ],
  "grade_history": [
