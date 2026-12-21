@@ -1,6 +1,6 @@
 {
  "timezone": "America/Chicago",
- "as_of": "2026-12-20T14:25:04-06:00",
+ "as_of": "2026-12-20T20:56:58-06:00",
  "parenting": [
   {
    "who": "Mom",
@@ -6145,8 +6145,8 @@
     "email_draft": null,
     "email_sent": false
    },
-   "as_of": "2026-12-19T20:54:27-06:00",
-   "note": "12/12 2:20pm Canvas LIVE: still Missing -/1 (PV no score, not flagged). | After-school Sun 12/13: Canvas still Missing -/1 (PV shows Chem 0 missing). | 12/17 9pm LIVE: Canvas still Missing -/1. ParentVUE 0 missing. Same as 2:15pm, not new. | 12/19 9pm LIVE: Canvas still Missing. ParentVUE 0 missing. Known discrepancy, not new."
+   "as_of": "2026-12-20T20:56:58-06:00",
+   "note": "12/12 2:20pm Canvas LIVE: still Missing -/1 (PV no score, not flagged). | After-school Sun 12/13: Canvas still Missing -/1 (PV shows Chem 0 missing). | 12/17 9pm LIVE: Canvas still Missing -/1. ParentVUE 0 missing. Same as 2:15pm, not new. | 12/19 9pm LIVE: Canvas still Missing. ParentVUE 0 missing. Known discrepancy, not new. | 12/20 9pm LIVE: Canvas still Missing -/1. ParentVUE 0 missing. Known discrepancy, not new."
   },
   {
    "id": "web-final-1218",
@@ -6191,8 +6191,8 @@
     "email_draft": null,
     "email_sent": false
    },
-   "as_of": "2026-12-19T20:54:27-06:00",
-   "note": "Canvas 12/19 2:10pm live: Final due 12/18 11:59pm now marked missing, score blank /100, not posted. Friday 9pm it was not yet graded. ParentVUE Chemistry still A 94.9%, 0 missing, last update 12/16, and does not list the Final. Likely the in-class final still waiting on a teacher entry, not evening homework. Canvas Chemistry total still 95.07%; Final group 15% shows N/A. Canvas 12/19 ~8:52pm live: still Missing, blank /100. Unchanged from 2:10pm. ParentVUE still does not list the Final; Chem 94.9 A, 0 missing."
+   "as_of": "2026-12-20T20:56:58-06:00",
+   "note": "Canvas 12/19 2:10pm live: Final due 12/18 11:59pm now marked missing, score blank /100, not posted. Friday 9pm it was not yet graded. ParentVUE Chemistry still A 94.9%, 0 missing, last update 12/16, and does not list the Final. Likely the in-class final still waiting on a teacher entry, not evening homework. Canvas Chemistry total still 95.07%; Final group 15% shows N/A. Canvas 12/19 ~8:52pm live: still Missing, blank /100. Unchanged from 2:10pm. ParentVUE still does not list the Final; Chem 94.9 A, 0 missing. Canvas 12/20 ~9pm live: still Missing, blank /100; course total 95.07%; Final group N/A. ParentVUE still does not list the Final; Chem 94.9 A, 0 missing. Unchanged from 2:25pm."
   },
   {
    "id": "band-final-items-1218",
@@ -6218,6 +6218,11 @@
   }
  ],
  "notes": [
+  {
+   "id": "bedtime-2026-12-20T20:56:00",
+   "as_of": "2026-12-20T20:56:58-06:00",
+   "text": "Sun 12/20 ~9pm CT NARROW LIVE weekend (PV Chrome autofill, first try; Canvas session). No change vs 2:25pm. PV QT2: Band 98.3 A+, Soc 90 A-, Web 94 A, Chem 94.9 A, S&C 98.59 A+, Eng 92.96 A-, Geo 90 A-; 0 missing. Canvas: Chem 95.07, Web 94.5, Eng 92.96. Chem Final still Missing on Canvas, blank /100; PV does not list it. Chem textbook pgs 174-186 still Missing on Canvas only (known discrepancy). No new courses. PV inbox newest still Pennies for Shoes (Francis, Dec 11 2:49pm); Alerts nothing new. Attendance nothing after 12/18. Gmail since 2:25pm: no new school or Canvas mail (Jostens photo promo only). No new Plaud since 12/18; no new Bennett said-done statement."
+  },
   {
    "id": "after-2026-12-20T14:25:00",
    "as_of": "2026-12-20T14:25:04-06:00",
@@ -7168,9 +7173,9 @@
    "letter": "A+",
    "percent": 98.3,
    "missing": 0,
-   "detail": "No change at 2:10 check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-20T14:25:04-06:00"
+   "as_of": "2026-12-20T20:56:58-06:00"
   },
   {
    "classId": "sociology",
@@ -7180,9 +7185,9 @@
    "letter": "A-",
    "percent": 90,
    "missing": 0,
-   "detail": "No change at 2:10 check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-20T14:25:04-06:00"
+   "as_of": "2026-12-20T20:56:58-06:00"
   },
   {
    "classId": "web-design",
@@ -7192,9 +7197,9 @@
    "letter": "A",
    "percent": 94,
    "missing": 0,
-   "detail": "No change at 2:10 check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-20T14:25:04-06:00"
+   "as_of": "2026-12-20T20:56:58-06:00"
   },
   {
    "classId": "chemistry",
@@ -7204,9 +7209,9 @@
    "letter": "A",
    "percent": 94.9,
    "missing": 0,
-   "detail": "No change at 2:10 check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-20T14:25:04-06:00"
+   "as_of": "2026-12-20T20:56:58-06:00"
   },
   {
    "classId": "strength-conditioning",
@@ -7216,9 +7221,9 @@
    "letter": "A+",
    "percent": 98.59,
    "missing": 0,
-   "detail": "No change at 2:10 check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-20T14:25:04-06:00"
+   "as_of": "2026-12-20T20:56:58-06:00"
   },
   {
    "classId": "english-10",
@@ -7228,9 +7233,9 @@
    "letter": "A-",
    "percent": 92.96,
    "missing": 0,
-   "detail": "No change at 2:10 check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-20T14:25:04-06:00"
+   "as_of": "2026-12-20T20:56:58-06:00"
   },
   {
    "classId": "geometry",
@@ -7240,9 +7245,9 @@
    "letter": "A-",
    "percent": 90,
    "missing": 0,
-   "detail": "No change at 2:10 check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-20T14:25:04-06:00"
+   "as_of": "2026-12-20T20:56:58-06:00"
   }
  ],
  "grade_history": [
