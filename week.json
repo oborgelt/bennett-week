@@ -1,6 +1,6 @@
 {
  "timezone": "America/Chicago",
- "as_of": "2026-12-21T14:18:49-06:00",
+ "as_of": "2026-12-21T20:54:57-06:00",
  "parenting": [
   {
    "who": "Mom",
@@ -6163,7 +6163,7 @@
     "email_draft": null,
     "email_sent": false
    },
-   "as_of": "2026-12-20T20:56:58-06:00",
+   "as_of": "2026-12-21T20:54:57-06:00",
    "note": "12/12 2:20pm Canvas LIVE: still Missing -/1 (PV no score, not flagged). | After-school Sun 12/13: Canvas still Missing -/1 (PV shows Chem 0 missing). | 12/17 9pm LIVE: Canvas still Missing -/1. ParentVUE 0 missing. Same as 2:15pm, not new. | 12/19 9pm LIVE: Canvas still Missing. ParentVUE 0 missing. Known discrepancy, not new. | 12/20 9pm LIVE: Canvas still Missing -/1. ParentVUE 0 missing. Known discrepancy, not new."
   },
   {
@@ -6209,7 +6209,7 @@
     "email_draft": null,
     "email_sent": false
    },
-   "as_of": "2026-12-20T20:56:58-06:00",
+   "as_of": "2026-12-21T20:54:57-06:00",
    "note": "Canvas 12/19 2:10pm live: Final due 12/18 11:59pm now marked missing, score blank /100, not posted. Friday 9pm it was not yet graded. ParentVUE Chemistry still A 94.9%, 0 missing, last update 12/16, and does not list the Final. Likely the in-class final still waiting on a teacher entry, not evening homework. Canvas Chemistry total still 95.07%; Final group 15% shows N/A. Canvas 12/19 ~8:52pm live: still Missing, blank /100. Unchanged from 2:10pm. ParentVUE still does not list the Final; Chem 94.9 A, 0 missing. Canvas 12/20 ~9pm live: still Missing, blank /100; course total 95.07%; Final group N/A. ParentVUE still does not list the Final; Chem 94.9 A, 0 missing. Unchanged from 2:25pm."
   },
   {
@@ -6236,6 +6236,11 @@
   }
  ],
  "notes": [
+  {
+   "id": "bedtime-2026-12-21T20:54:57",
+   "as_of": "2026-12-21T20:54:57-06:00",
+   "text": "Mon 12/21 ~9pm CT NARROW PARTIAL winter break (Canvas session live; ParentVUE login page, Chrome autofill did not fill, no attempt made, so ParentVUE not read). Compared with 2:10pm: no change. Canvas: Chem 95.07, Web 94.5, Eng 92.96. Chem Final still Missing on Canvas, blank /100, Final group N/A. Chem textbook pgs 174-186 still Missing -/1 on Canvas only (known discrepancy). No new courses; no Canvas activity since 12/18. ParentVUE grade rows left at the 12/21 2:10pm live read: Band 98.3 A+, Soc 90 A-, Web 94 A, Chem 94.9 A, S&C 98.59 A+, Eng 92.96 A-, Geo 90 A-; 0 missing. ParentVUE inbox and alerts not read tonight. Gmail since 2:10pm: no new school or Canvas mail (Jostens photo promo only). No new Plaud since 12/18; no new Bennett said-done statement; no new discrepancy."
+  },
   {
    "id": "after-2026-12-21T14:18:49",
    "as_of": "2026-12-21T14:18:49-06:00",
