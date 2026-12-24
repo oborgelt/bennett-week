@@ -1,6 +1,6 @@
 {
  "timezone": "America/Chicago",
- "as_of": "2026-12-23T20:55:00-06:00",
+ "as_of": "2026-12-24T14:20:00-06:00",
  "parenting": [
   {
    "who": "Mom",
@@ -6237,6 +6237,11 @@
  ],
  "notes": [
   {
+   "id": "after-2026-12-24T14:20:00",
+   "as_of": "2026-12-24T14:20:00-06:00",
+   "text": "Thu 12/24 ~2:10pm CT FULL LIVE winter break, no school (PV Chrome autofill, first try; Canvas session). No change vs Wed 9pm. PV QT2: Band 98.3 A+, Soc 90 A-, Web 94 A, Chem 94.9 A, S&C 98.59 A+, Eng 92.96 A-, Geo 90 A-; 0 missing. Canvas: Chem 95.07, Web 94.5, Eng 92.96. Chem Final still Missing on Canvas, blank /100; PV does not list it. Chem textbook pgs 174-186 still Missing on Canvas only (known discrepancy). No new courses beyond (S2) Video Production I already noted. Nothing new due. PV inbox newest still Pennies for Shoes (Francis, Dec 11 2:49pm); Alerts nothing new. Attendance nothing after 12/18. Gmail since Wed 9pm: no new school or Canvas mail (Jostens photo promo only). oeband.com: no new announcements or payment changes. Band calendar agenda still shows Pep Band Tue 1/5 and Fri 1/8, 5:30pm. English agenda unchanged (ends 12/18). District/East/PV: winter break 12/21-1/1, professional days 1/4-1/5, back 1/6; Board of Education 1/7 5:45-9pm. Parenting: Bennett with Dad until Thu 12/24 9pm, then Mom until Wed 12/30 6pm. No new Bennett said-done statement."
+  },
+  {
    "id": "bedtime-2026-12-23T20:55:00",
    "as_of": "2026-12-23T20:55:00-06:00",
    "text": "Wed 12/23 ~9pm CT NARROW PARTIAL winter break (Canvas session live; ParentVUE login page, Chrome autofill filled the username but the password box stayed empty, no sign-in attempt, so ParentVUE not read). Compared with 2:10pm: no change on Canvas. Canvas: Chem 95.07, Web 94.5, Eng 92.96. Chem Final still Missing on Canvas, blank /100, Final group N/A. Chem textbook pgs 174-186 still Missing -/1 on Canvas only (known discrepancy). No new courses beyond (S2) Video Production I already noted. ParentVUE grade rows left at the 12/23 2:10pm live read: Band 98.3 A+, Soc 90 A-, Web 94 A, Chem 94.9 A, S&C 98.59 A+, Eng 92.96 A-, Geo 90 A-; 0 missing. ParentVUE inbox and alerts not read tonight. Gmail since 2:10pm: no new school or Canvas mail (Jostens photo promos and a Trump Account promo only). No Plaud recording today; no new Bennett said-done statement; no new discrepancy."
@@ -7223,7 +7228,7 @@
    "missing": 0,
    "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-23T14:26:16-06:00"
+   "as_of": "2026-12-24T14:20:00-06:00"
   },
   {
    "classId": "sociology",
@@ -7235,7 +7240,7 @@
    "missing": 0,
    "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-23T14:26:16-06:00"
+   "as_of": "2026-12-24T14:20:00-06:00"
   },
   {
    "classId": "web-design",
@@ -7247,7 +7252,7 @@
    "missing": 0,
    "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-23T14:26:16-06:00"
+   "as_of": "2026-12-24T14:20:00-06:00"
   },
   {
    "classId": "chemistry",
@@ -7259,7 +7264,7 @@
    "missing": 0,
    "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-23T14:26:16-06:00"
+   "as_of": "2026-12-24T14:20:00-06:00"
   },
   {
    "classId": "strength-conditioning",
@@ -7271,7 +7276,7 @@
    "missing": 0,
    "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-23T14:26:16-06:00"
+   "as_of": "2026-12-24T14:20:00-06:00"
   },
   {
    "classId": "english-10",
@@ -7283,7 +7288,7 @@
    "missing": 0,
    "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-23T14:26:16-06:00"
+   "as_of": "2026-12-24T14:20:00-06:00"
   },
   {
    "classId": "geometry",
@@ -7295,7 +7300,7 @@
    "missing": 0,
    "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-23T14:26:16-06:00"
+   "as_of": "2026-12-24T14:20:00-06:00"
   }
  ],
  "grade_history": [
