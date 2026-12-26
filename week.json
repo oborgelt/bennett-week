@@ -1,6 +1,6 @@
 {
  "timezone": "America/Chicago",
- "as_of": "2026-12-25T20:55:00-06:00",
+ "as_of": "2026-12-26T14:23:55-06:00",
  "parenting": [
   {
    "who": "Mom",
@@ -6237,6 +6237,11 @@
  ],
  "notes": [
   {
+   "id": "after-2026-12-26T14:23:55",
+   "as_of": "2026-12-26T14:23:55-06:00",
+   "text": "Sat 12/26 ~2:10pm CT FULL LIVE winter break, Saturday, no school (PV Chrome autofill, first try; Canvas session). Compared with Fri 9pm: no change. PV QT2: Band 98.3 A+, Soc 90 A-, Web 94 A, Chem 94.9 A, S&C 98.59 A+, Eng 92.96 A-, Geo 90 A-; 0 missing. Canvas: Chem 95.07, Web 94.5, Eng 92.96. Chem Final still Missing on Canvas, blank /100; PV does not list it. Chem textbook pgs 174-186 still Missing on Canvas only (known discrepancy). No new courses beyond (S2) Video Production I already noted. Nothing due over break; Canvas calendar says no events after 12/24. PV inbox newest still Pennies for Shoes (Francis, Dec 11 2:49pm); Alerts nothing new. Attendance nothing after 12/18. Gmail since Fri 9pm: no new school or Canvas mail (Lifetouch photo promo only, 6:29am CT). oeband.com: announcements blank; Pep Band Tue 1/5 and Fri 1/8, 5:30-9:30pm still listed; also 1/15, 1/26; All-State 1/16; Booster mtg 1/19 7pm. Payments and forms unchanged. English agenda unchanged (ends 12/18). District/East: winter break 12/21-1/1, professional days 1/4-1/5, back 1/6; Board of Education 1/7 5:45-9pm. Parenting: Bennett with Mom from Thu 12/24 9pm until Wed 12/30 6pm. No new Bennett said-done statement; no new discrepancy."
+  },
+  {
    "id": "bedtime-2026-12-25T20:55:00",
    "as_of": "2026-12-25T20:55:00-06:00",
    "text": "Fri 12/25 ~9pm CT NARROW LIVE winter break, Christmas (PV Chrome autofill, first try; Canvas session). Compared with 2:10pm: no change. PV QT2: Band 98.3 A+, Soc 90 A-, Web 94 A, Chem 94.9 A, S&C 98.59 A+, Eng 92.96 A-, Geo 90 A-; 0 missing. Canvas: Chem 95.07, Web 94.5, Eng 92.96. Chem Final still Missing on Canvas, blank /100; PV does not list it. Chem textbook pgs 174-186 still Missing on Canvas only (known discrepancy). No new courses beyond (S2) Video Production I already noted. PV inbox newest still Pennies for Shoes (Francis, Dec 11 2:49pm); Alerts nothing new. Gmail since 2:10pm: no new school or Canvas mail. No new Plaud on 12/24-12/25; no new Bennett said-done statement; no new discrepancy."
@@ -7231,9 +7236,9 @@
    "letter": "A+",
    "percent": 98.3,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-25T20:55:00-06:00"
+   "as_of": "2026-12-26T14:23:55-06:00"
   },
   {
    "classId": "sociology",
@@ -7243,9 +7248,9 @@
    "letter": "A-",
    "percent": 90,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-25T20:55:00-06:00"
+   "as_of": "2026-12-26T14:23:55-06:00"
   },
   {
    "classId": "web-design",
@@ -7255,9 +7260,9 @@
    "letter": "A",
    "percent": 94,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-25T20:55:00-06:00"
+   "as_of": "2026-12-26T14:23:55-06:00"
   },
   {
    "classId": "chemistry",
@@ -7267,9 +7272,9 @@
    "letter": "A",
    "percent": 94.9,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-25T20:55:00-06:00"
+   "as_of": "2026-12-26T14:23:55-06:00"
   },
   {
    "classId": "strength-conditioning",
@@ -7279,9 +7284,9 @@
    "letter": "A+",
    "percent": 98.59,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-25T20:55:00-06:00"
+   "as_of": "2026-12-26T14:23:55-06:00"
   },
   {
    "classId": "english-10",
@@ -7291,9 +7296,9 @@
    "letter": "A-",
    "percent": 92.96,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-25T20:55:00-06:00"
+   "as_of": "2026-12-26T14:23:55-06:00"
   },
   {
    "classId": "geometry",
@@ -7303,9 +7308,9 @@
    "letter": "A-",
    "percent": 90,
    "missing": 0,
-   "detail": "No change at 9pm check",
+   "detail": "No change at 2:10pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-25T20:55:00-06:00"
+   "as_of": "2026-12-26T14:23:55-06:00"
   }
  ],
  "grade_history": [
