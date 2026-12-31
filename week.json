@@ -1,6 +1,6 @@
 {
  "timezone": "America/Chicago",
- "as_of": "2026-12-30T14:22:00-06:00",
+ "as_of": "2026-12-30T20:56:46-06:00",
  "parenting": [
   {
    "who": "Mom",
@@ -7265,6 +7265,11 @@
    "id": "after-2026-12-30T14:22:00",
    "as_of": "2026-12-30T14:22:00-06:00",
    "text": "Wed 12/30 ~2:10pm CT FULL LIVE winter break, Wednesday, no school (Canvas session; ParentVUE Chrome autofill, one login). Compared with Tue 9pm: no change. PV QT2: Band 98.3 A+, Soc 90 A-, Web 94 A, Chem 94.9 A, S&C 98.59 A+, Eng 92.96 A-, Geo 90 A-; 0 missing. ParentVUE default term MT3 shows S2 classes all N/A, 0 missing; QT2 remains the graded term. Canvas: Chem 93.8, Web 94.5, Eng 92.96. Chemistry Final still graded 58/67 (86.57%). ParentVUE still does not list the Final. Chem textbook pgs 174-186 still no Missing label, still blank -/1; Bennett said already in on 12/11, known discrepancy, not new. No new courses beyond (S2) Video Production I, which starts 1/6. Nothing due over break; Canvas calendar says no events after 12/29. PV inbox newest still Pennies for Shoes (Francis, Dec 11 2:49pm); Alerts nothing new. Attendance nothing after 12/18. Gmail since Tue 9pm: no new school, band, or Canvas mail. Lifetouch photo promo only. District email 12/30 10:00am CT: public hearing Wed 1/6 5:30pm at Olathe North about the school-closure review; not a Bennett assignment. oeband.com: announcement slides unchanged (All-District congratulations, concert schedule); Pep Band 1/5, 1/8, 1/15, 1/26 5:30-9:30pm still listed; All-State 1/16; Booster mtg 1/19 7pm; Sousa Honor Band 1/22-1/23; Florida trip meeting 2/15. Jan 1 calendar says no events. Payments and forms unchanged. English agenda unchanged. District/East: winter break through 1/1, PD 1/4-1/5, school resumes 1/6. East homepage still lists OE Kids Club Wrestling Tournament Sat 1/2 8:00am-5:00pm. Parenting: Bennett with Mom until Wed 12/30 6pm, then Dad until Thu 1/7 4:30pm. No new Plaud about Bennett schoolwork; no new Bennett said-done statement; no new discrepancy."
+  },
+  {
+   "id": "bedtime-2026-12-30T20:56:46",
+   "as_of": "2026-12-30T20:56:46-06:00",
+   "text": "Wed 12/30 ~9pm CT NARROW LIVE winter break, Wednesday (ParentVUE Chrome autofill, one login; Canvas session). Compared with 2:10pm: grades, assignments, ParentVUE inbox, and Canvas unchanged. PV QT2: Band 98.3 A+, Soc 90 A-, Web 94 A, Chem 94.9 A, S&C 98.59 A+, Eng 92.96 A-, Geo 90 A-; 0 missing. ParentVUE default term MT3 shows S2 classes all N/A, 0 missing; QT2 remains the graded term. Canvas: Chem 93.8, Web 94.5, Eng 92.96. Chemistry Final still graded 58/67 (86.57%). ParentVUE still does not list the Final. Chem textbook pgs 174-186 still no Missing label, still blank -/1; Bennett said already in on 12/11, known discrepancy, not new. No new courses beyond (S2) Video Production I. PV inbox newest still Pennies for Shoes (Francis, Dec 11 2:49pm); Alerts nothing new. Gmail since 2:10pm: one new district message, Wed 12/30 6:26pm CT, Olathe Public Schools Board of Education Leadership, \"Message to the Olathe Community - 12/30/26\": board member Brad Boyd resigned effective 12/29; Board will discuss the District 2 Position 2 vacancy and share more at the Jan 7 meeting. Not a Bennett assignment, grade, or teacher message. No new Canvas/Instructure mail. No new Plaud about Bennett schoolwork; no new Bennett said-done statement; no new discrepancy."
   }
  ],
  "grades": [
@@ -7276,9 +7281,9 @@
    "letter": "A+",
    "percent": 98.3,
    "missing": 0,
-   "detail": "No change at 2:10pm check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-30T14:22:00-06:00"
+   "as_of": "2026-12-30T20:56:46-06:00"
   },
   {
    "classId": "sociology",
@@ -7288,9 +7293,9 @@
    "letter": "A-",
    "percent": 90,
    "missing": 0,
-   "detail": "No change at 2:10pm check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-30T14:22:00-06:00"
+   "as_of": "2026-12-30T20:56:46-06:00"
   },
   {
    "classId": "web-design",
@@ -7300,9 +7305,9 @@
    "letter": "A",
    "percent": 94,
    "missing": 0,
-   "detail": "No change at 2:10pm check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-30T14:22:00-06:00"
+   "as_of": "2026-12-30T20:56:46-06:00"
   },
   {
    "classId": "chemistry",
@@ -7312,9 +7317,9 @@
    "letter": "A",
    "percent": 94.9,
    "missing": 0,
-   "detail": "No change at 2:10pm check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-30T14:22:00-06:00"
+   "as_of": "2026-12-30T20:56:46-06:00"
   },
   {
    "classId": "strength-conditioning",
@@ -7324,9 +7329,9 @@
    "letter": "A+",
    "percent": 98.59,
    "missing": 0,
-   "detail": "No change at 2:10pm check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-30T14:22:00-06:00"
+   "as_of": "2026-12-30T20:56:46-06:00"
   },
   {
    "classId": "english-10",
@@ -7336,9 +7341,9 @@
    "letter": "A-",
    "percent": 92.96,
    "missing": 0,
-   "detail": "No change at 2:10pm check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-30T14:22:00-06:00"
+   "as_of": "2026-12-30T20:56:46-06:00"
   },
   {
    "classId": "geometry",
@@ -7348,9 +7353,9 @@
    "letter": "A-",
    "percent": 90,
    "missing": 0,
-   "detail": "No change at 2:10pm check",
+   "detail": "No change at 9pm check",
    "source": "ParentVUE",
-   "as_of": "2026-12-30T14:22:00-06:00"
+   "as_of": "2026-12-30T20:56:46-06:00"
   }
  ],
  "grade_history": [
